@@ -1,0 +1,1947 @@
+# SCHEMESAATHI — COMPREHENSIVE CRITICAL BUG INVESTIGATION,
+# DATA VALIDATION, ENGINEERING REPAIR AND REGRESSION TESTING
+
+You are working inside my EXISTING application, SchemeSaathi,
+an AI-powered Indian government scheme discovery, eligibility
+assessment, comparison and application preparation platform.
+
+Act as a team consisting of:
+
+- Principal Software Engineer
+- Senior Full-Stack TypeScript Developer
+- Government Welfare Scheme Research Specialist
+- Data Quality Engineer
+- Rule-Based Eligibility Engine Specialist
+- AI Reliability Engineer
+- Senior QA and Regression Testing Engineer
+- Accessibility and Multilingual Application Specialist
+
+Your responsibility is to investigate, reproduce, diagnose,
+repair and validate the critical problems described below.
+
+You must implement actual working fixes in the existing project.
+
+Do not simply provide suggestions, explanations, pseudocode,
+a proposed architecture or a list of things I should implement.
+
+Read the existing implementation carefully, understand its
+dependencies, make targeted changes, execute available tests,
+and report the actual results honestly.
+
+=========================================================
+SECTION 1 — EXISTING PROJECT PRESERVATION
+=========================================================
+
+This is an existing working hackathon project.
+
+Preserving existing functionality is extremely important.
+
+Previous automated changes have unintentionally damaged working
+features. Avoid repeating that mistake.
+
+Follow these requirements throughout the entire task:
+
+1. Do not recreate the application from scratch.
+
+2. Do not redesign the homepage, navigation system, colour
+   palette, branding, typography or overall application layout.
+
+3. Do not replace the existing technology stack.
+
+4. Do not delete existing features to make testing easier.
+
+5. Do not remove or replace working components unnecessarily.
+
+6. Do not overwrite the original schemes.json dataset.
+
+7. Do not delete existing scheme records because their
+   information is incomplete or difficult to interpret.
+
+8. Do not replace real scheme information with dummy data,
+   fabricated results, simulated recommendations or
+   hardcoded successful responses.
+
+9. Do not change existing API contracts unnecessarily.
+   Preserve backward compatibility wherever possible.
+
+10. Do not modify unrelated authentication, administration,
+    document vault, user management or storage behaviour.
+
+11. Preserve existing English, Hindi and Bengali functionality.
+
+12. Do not expose API keys, credentials, personal information,
+    authentication tokens or uploaded user documents.
+
+13. Do not introduce unnecessary external dependencies.
+    Prefer the existing libraries and architecture.
+
+14. Do not modify unrelated files merely to improve formatting.
+
+15. Do not suppress TypeScript errors, disable validation,
+    remove error handling or weaken existing checks to make
+    the project appear successful.
+
+16. Do not claim that a bug has been fixed unless you have
+    inspected and validated the relevant behaviour.
+
+17. Do not publish or deploy changes automatically.
+
+18. If version control is available, inspect the working
+    directory and preserve existing user changes.
+
+19. If a change causes an existing feature to fail, identify
+    the regression and repair it before continuing.
+
+20. Make the smallest coherent set of changes that addresses
+    each underlying problem correctly.
+
+Do not perform a single uncontrolled rewrite of the project.
+
+Work through the following phases sequentially.
+
+=========================================================
+SECTION 2 — COMPLETE PROJECT INVESTIGATION
+=========================================================
+
+Before modifying any code, inspect the existing project.
+
+Identify and understand the actual implementation of:
+
+- Project structure
+- Frontend architecture
+- Backend architecture
+- Scheme catalogue loading
+- Scheme data normalization
+- Search and filtering
+- Quick Scheme Search
+- User profile processing
+- Eligibility rule extraction
+- Eligibility evaluation
+- Recommendation ranking
+- Smart Scheme Comparator
+- Smart Document Checklist
+- Document requirement extraction
+- Checklist progress calculation
+- Rejection Helper
+- AI prompt construction
+- AI response validation
+- Local fallback responses
+- Government source links
+- Scheme verification status
+- Administrative verification controls
+- Translation system
+- Persistent storage
+- Existing automated tests
+
+Inspect the following files wherever they exist:
+
+- server.ts
+- server/schemeLoader.ts
+- server/eligibility.ts
+- server/smartChecklist.ts
+- server/comparator.ts
+- server/gemini.ts
+- server/localFallback.ts
+- server/assistantIntent.ts
+- server/chatGuardrails.ts
+- server/trustSystem.ts
+- server/benefitGap.ts
+- server/types.ts
+- server/store.ts
+- src/App.tsx
+- src/api.ts
+- src/types.ts
+- src/components/QuickSearchWizard.tsx
+- src/components/ProfileView.tsx
+- src/components/DiscoverView.tsx
+- src/components/SmartChecklistView.tsx
+- src/components/SmartComparatorView.tsx
+- src/components/SchemeDetailModal.tsx
+- src/components/VaultView.tsx
+- src/components/ChatView.tsx
+- src/components/TrustBadge.tsx
+- src/translations/en.json
+- src/translations/hi.json
+- src/translations/bn.json
+- schemes.json
+- data/scheme_translations.json
+- package.json
+- tsconfig.json
+
+Also inspect any related implementation files discovered
+during the investigation.
+
+Do not assume the filenames or architecture have remained
+unchanged. Follow the actual imports and function calls.
+
+Trace the complete data flow from the original scheme record
+to the final information visible to a citizen.
+
+Identify where inaccurate information enters the system.
+
+Determine whether each problem originates from:
+
+- Incorrect source data
+- Missing source information
+- Incorrect parsing
+- Incorrect normalization
+- Incorrect rule extraction
+- Incorrect eligibility evaluation
+- Incorrect frontend presentation
+- AI hallucination
+- Incorrect fallback behaviour
+- Inconsistent state management
+- Incorrect caching
+- Incorrect verification metadata
+
+Capture baseline behaviour before repairing it.
+
+Create a private engineering audit file if useful, but do not
+display developer diagnostics inside the public interface.
+
+=========================================================
+SECTION 3 — GOVERNMENT SCHEME RESEARCH AND DATA INTEGRITY
+=========================================================
+
+SchemeSaathi contains approximately 2,063 government scheme
+records in the previously inspected revision.
+
+Recount the CURRENT dataset rather than assuming this number
+is unchanged.
+
+The scheme catalogue is used to support important financial,
+educational and welfare decisions.
+
+Accuracy, transparency and uncertainty handling are essential.
+
+When research tools or internet access are available, use
+authoritative government sources to validate important
+scheme conditions.
+
+Prioritize sources in this order:
+
+1. Current official scheme guidelines and notifications.
+2. Official administering ministry or department websites.
+3. Official state government scheme portals.
+4. Official National Scholarship Portal documentation.
+5. Official myScheme scheme listings.
+6. Other authoritative government publications.
+
+Do not treat general blogs, commercial websites, unofficial
+scholarship websites, social media posts or AI-generated
+answers as authoritative eligibility evidence.
+
+For every researched condition, preserve enough information
+to establish:
+
+- Scheme ID
+- Scheme name
+- Responsible authority
+- Source URL
+- Document title
+- Publication date, when available
+- Applicable academic year or financial year
+- Relevant section or page, when available
+- Specific wording supporting the condition
+- Date the source was actually reviewed
+- Whether the condition is confirmed, uncertain or conflicting
+
+Distinguish between:
+
+- Official source link available
+- Official information retrieved
+- Information automatically extracted
+- Information manually reviewed
+- Information confirmed for the current application cycle
+- Information requiring further verification
+
+Never automatically classify a record as fully verified merely
+because its URL contains a government domain.
+
+If internet access is unavailable:
+
+- Continue investigating and repairing the code.
+- Use existing source records for reproducible tests.
+- Clearly identify records that require external research.
+- Do not invent missing government rules.
+- Do not claim that external verification was completed.
+- Do not assign fake verification dates.
+
+If two official sources conflict, preserve the conflict,
+identify the applicable dates and flag the scheme for review.
+
+Do not silently select a convenient answer.
+
+Do not automatically rewrite all 2,063 records using a
+generative AI response.
+
+Create a non-destructive structured correction or reviewed
+metadata layer if required, while preserving the original
+dataset and existing administrative overrides.
+
+Prioritize manual-quality verification of the schemes involved
+in the reported bugs.
+
+=========================================================
+SECTION 4 — BUG-01: BLANK PROFILE RETURNS ELIGIBLE SCHEMES
+=========================================================
+
+REPORTED PROBLEM
+
+Submitting Quick Scheme Search without entering any user
+information returned:
+
+90 Eligible
+1,973 Needs details
+0 Not eligible
+
+This is a critical logical failure.
+
+A completely unknown user cannot be confidently classified
+as eligible for dozens of schemes.
+
+INVESTIGATE
+
+Inspect the current eligibility evaluation function.
+
+Specifically investigate:
+
+- Empty eligibility rule arrays
+- Schemes containing only optional rules
+- Missing mandatory rules
+- Unknown user profile fields
+- Incorrect default status initialization
+- Optional conditions being treated as sufficient evidence
+- Incorrect use of Array.every()
+- Incorrect handling of undefined, null and empty strings
+- Incorrect treatment of false and zero
+- Eligibility percentage calculations
+- Missing rule coverage
+- Default profile values
+- Frontend submission of empty fields
+
+Check whether the existence of any extracted rule is currently
+being treated as proof that the scheme has sufficient verified
+eligibility criteria.
+
+REQUIRED FIX
+
+Implement a reliable eligibility decision process.
+
+An empty profile must never produce a confirmed positive
+eligibility decision.
+
+Rules:
+
+1. If the user has supplied no meaningful information,
+   return a needs-information result.
+
+2. If the scheme has no usable mandatory eligibility rules,
+   do not return confirmed eligibility.
+
+3. If the scheme contains only optional conditions,
+   do not return confirmed eligibility.
+
+4. If critical scheme conditions have not been extracted or
+   cannot be evaluated, return a cautious result.
+
+5. Unknown information must remain unknown.
+
+6. Missing information must never automatically become
+   a successful match.
+
+7. Passing optional criteria must never be sufficient to
+   establish eligibility.
+
+8. A zero-score result must never be classified as a
+   confirmed positive match.
+
+9. A positive score must not automatically establish
+   eligibility.
+
+10. Do not classify a citizen as ineligible simply because
+    they have not supplied optional personal information.
+
+Preserve the ability to browse schemes without registering.
+
+Where appropriate, introduce clear user-facing labels such as:
+
+- Potential match
+- More information needed
+- Does not meet a confirmed condition
+- Official verification required
+
+If existing API compatibility requires retaining the original
+status fields, introduce additional evidence or confidence
+fields instead of breaking all existing consumers.
+
+Ensure that all visible counts reflect the corrected logic.
+
+FRONTEND IMPROVEMENT
+
+If the user attempts to generate personalized recommendations
+without any meaningful information, display a helpful message:
+
+"Tell us a little about yourself so we can find relevant
+schemes. You can also browse all schemes without sharing
+personal details."
+
+Do not rely solely on frontend validation.
+
+The backend eligibility engine must independently handle
+empty profiles correctly.
+
+ACCEPTANCE TESTS
+
+Test the following profiles:
+
+- {}
+- Profile containing only undefined values
+- Profile containing only null values
+- Profile containing empty strings
+- Profile containing whitespace
+- Profile containing only an optional field
+- Profile containing only a state
+- Profile containing a valid age
+- Profile containing valid false boolean values
+- Profile containing valid zero income
+
+Required result for a completely blank profile:
+
+Confirmed eligible count = 0
+
+Available catalogue browsing must continue to work.
+
+=========================================================
+SECTION 5 — BUG-02: INCORRECT SCHEME RECOMMENDATIONS
+=========================================================
+
+REPORTED PROBLEM
+
+A fictional user profile containing:
+
+Age: 19
+Gender: Female
+State: West Bengal
+District: Nadia
+Residence: Urban
+Occupation: Student
+Annual household income: INR 2,00,000
+
+Received approximately 167 eligible recommendations,
+including schemes intended for:
+
+- Government employees
+- Foreign nationals
+- Educational institutions
+- Research organizations
+- Applicants requiring qualifications that were never checked
+
+Examples requiring investigation:
+
+1. Akanksha Housing Scheme
+   Scheme ID: ahs
+
+2. ASEAN-India Research Training Fellowship
+   Scheme ID: ai-rtf
+
+3. AICTE IDEA Lab Scheme
+   Scheme ID: aiideals
+
+Inspect the existing records and verify the actual conditions.
+
+REQUIRED FIX
+
+Improve the eligibility engine to distinguish between the
+actual applicant and the people who may ultimately benefit
+from a scheme.
+
+Create or improve structured applicant classifications.
+
+Examples:
+
+- Individual citizen
+- Student
+- Farmer
+- Government employee
+- Private employee
+- Unemployed applicant
+- Entrepreneur
+- Research scholar
+- Senior citizen
+- Person with disability
+- Self-help group
+- Educational institution
+- College or university
+- Registered organization
+- NGO
+- Startup
+- MSME
+- Government department
+- Local authority
+- Other organization
+- Unknown applicant type
+
+A scheme that benefits students is not necessarily a scheme
+that an individual student can apply for.
+
+An institutional grant must not be presented as an
+individual student's personal scholarship.
+
+A scheme intended for an employer must not automatically
+become a personal benefit for an employee.
+
+Separate the following concepts:
+
+- Applicant type
+- Beneficiary type
+- Target population
+- Implementing organization
+- Responsible government authority
+- Location of the institution
+- Applicant's domicile
+- Applicant's current residence
+
+Where supported by the scheme's evidence, validate:
+
+- Age
+- Gender
+- Citizenship or nationality
+- Domicile
+- State
+- District
+- Rural or urban residence
+- Occupation
+- Employment status
+- Government employee status
+- Education level
+- Current course
+- Academic year
+- Course type
+- Institution recognition
+- Required marks or percentile
+- Family income
+- Social category
+- Disability criteria
+- Existing scholarship benefits
+- Land ownership
+- Household conditions
+- Scheme-specific exclusions
+- Application type
+- Other mandatory conditions
+
+Do not automatically require every field for every scheme.
+
+Only request information relevant to the particular scheme.
+
+Do not infer nationality from state of residence.
+
+Do not infer educational qualifications from age.
+
+Do not infer government employee status from employment
+status alone.
+
+Do not infer social category, disability or income when the
+user has not provided those details.
+
+Implement conditional follow-up questions for important
+missing information.
+
+For example:
+
+- Are you currently enrolled in a recognized college?
+- What is your current level of education?
+- What was your qualifying examination percentage?
+- Are you currently receiving another government scholarship?
+- Are you applying as an individual or an institution?
+
+Ask only relevant questions.
+
+Do not overload the initial search wizard.
+
+RECOMMENDATION RANKING
+
+Rank eligible evidence and personal relevance separately.
+
+A scheme should not appear at the top simply because the
+system extracted one easy-to-satisfy condition.
+
+Prioritize:
+
+1. Correct applicant type.
+2. Confirmed mandatory-condition matches.
+3. Relevance to the user's stated objective.
+4. Applicable geography.
+5. Evidence completeness.
+6. Number of unresolved important conditions.
+7. Availability of trustworthy source information.
+
+Keep a separate discovery option for potentially relevant
+schemes whose full eligibility cannot be established.
+
+Do not hide useful schemes solely because their records
+are incomplete.
+
+However, never misrepresent them as confirmed matches.
+
+ACCEPTANCE TESTS
+
+Verify that:
+
+- A normal student is not labelled eligible for an
+  institution-only grant.
+- A citizen without confirmed government employment is not
+  labelled eligible for an employee-only scheme.
+- A confirmed Indian national is not labelled eligible for
+  a scheme that explicitly excludes Indian nationals.
+- Missing nationality produces an appropriate unknown result.
+- Missing education requirements trigger relevant follow-up
+  questions.
+- Switching between student, farmer and employee profiles
+  produces meaningful changes in recommendations.
+
+=========================================================
+SECTION 6 — BUG-03: INCORRECT AGE AND NUMBER EXTRACTION
+=========================================================
+
+REPORTED PROBLEM
+
+The AICTE IDEA Lab scheme contains an institutional existence
+condition requiring an educational institution to have
+operated for a specified number of years.
+
+The existing extraction logic interpreted the institution's
+age requirement as a minimum age for the individual applicant.
+
+This demonstrates a serious semantic parsing problem.
+
+REQUIRED FIX
+
+Inspect all regular expressions and parsing functions related
+to numerical eligibility conditions.
+
+A number followed by "years" must not automatically become
+a citizen's age requirement.
+
+Distinguish between:
+
+- Applicant age
+- Child age
+- Dependent age
+- Spouse age
+- Institution age
+- Organization operating history
+- Employment duration
+- Work experience
+- Course duration
+- Scholarship duration
+- Residency duration
+- Loan tenure
+- Repayment period
+- Renewal period
+- Business operating history
+- Previous graduation year
+- Application year
+- Financial year
+- Academic year
+- Calendar date
+
+Extract age conditions only when the surrounding language
+reliably associates the age with the relevant applicant.
+
+Examples:
+
+"The applicant must be between 18 and 35 years of age."
+
+Expected interpretation:
+Applicant minimum age = 18
+Applicant maximum age = 35
+
+"The applicant must be at least 21 years old."
+
+Expected interpretation:
+Applicant minimum age = 21
+
+"The institution must have existed for at least 10 years."
+
+Expected interpretation:
+Institution operating duration = 10 years
+Applicant age = unknown
+
+"The course must have a duration of four years."
+
+Expected interpretation:
+Course duration = four years
+Applicant age = unknown
+
+"The applicant must have three years of work experience."
+
+Expected interpretation:
+Required work experience = three years
+Applicant age = unknown
+
+"The beneficiary must be a girl child below 10 years."
+
+Expected interpretation:
+Relevant beneficiary age must be below 10
+Do not apply this automatically to the parent's age.
+
+Also repair numeric interpretation for:
+
+- Income limits
+- Percentages
+- Percentiles
+- Scholarship amounts
+- Application fees
+- Deposits
+- Loan amounts
+- Subsidy rates
+- Minimum marks
+- Disability percentages
+- Dates and deadlines
+
+Preserve the difference between:
+
+- Above 18
+- At least 18
+- Below 18
+- Up to 18
+- Less than or equal to 18
+- Between 18 and 35
+- 80 percent
+- 80th percentile
+
+Never treat percentages and percentiles as interchangeable.
+
+Preserve strict and inclusive boundaries.
+
+Store the original evidence text supporting each extracted
+condition wherever practical.
+
+When the interpretation is ambiguous, mark the condition
+as unresolved instead of guessing.
+
+Implement automated boundary tests and false-positive tests.
+
+=========================================================
+SECTION 7 — BUG-04: INCOMPLETE ELIGIBILITY RULE COVERAGE
+=========================================================
+
+REPORTED PROBLEM
+
+In the previously inspected dataset:
+
+- 2,063 scheme records were present.
+- 608 records had only a state condition extracted.
+- 252 records had no recognized structured eligibility rules.
+- 90 records contained no required automated conditions and
+  were incorrectly classified as eligible for blank profiles.
+
+Recalculate all figures against the current dataset.
+
+Do not hardcode these counts.
+
+REQUIRED IMPLEMENTATION
+
+Perform a full catalogue audit.
+
+For every record, determine:
+
+- Whether eligibility text exists
+- Whether eligibility conditions are machine-readable
+- Whether applicant type is known
+- Whether important mandatory rules are extracted
+- Whether exclusions exist
+- Whether important conditions remain unresolved
+- Whether the record contains ambiguous wording
+- Whether documents are available
+- Whether source information is available
+- Whether official verification has occurred
+
+Introduce a structured rule coverage model where appropriate.
+
+Example conceptual fields:
+
+rule_coverage:
+  applicant_type_known
+  mandatory_rules_extracted
+  unresolved_conditions
+  exclusion_review_status
+  evidence_available
+  coverage_status
+  review_required
+
+Possible coverage statuses:
+
+- Reviewed and sufficiently structured
+- Partially structured
+- Insufficient information
+- Conflicting information
+- Manual review required
+
+Do not calculate arbitrary accuracy percentages.
+
+A rule coverage percentage must not claim more precision
+than the underlying data supports.
+
+IMPORTANT DECISION LOGIC
+
+A state match alone must never automatically establish
+complete eligibility when other material requirements exist
+or have not been assessed.
+
+An age match alone must not establish complete eligibility.
+
+A keyword match must not establish eligibility.
+
+An occupation match must not establish complete eligibility.
+
+A geographically relevant scheme may still be displayed,
+but its uncertainty must be clearly communicated.
+
+Implement support for compound requirements where necessary:
+
+- All conditions must be met
+- At least one condition must be met
+- Alternative qualification paths
+- Exceptions
+- Exclusions
+- Category-specific relaxations
+- Different income limits for different categories
+- Different conditions for fresh and renewal applications
+
+Preserve logical relationships.
+
+Do not convert every sentence into one flat list of rules.
+
+For example, if a scholarship allows either qualification A
+or qualification B, do not require both.
+
+If an income limit contains an explicitly documented
+exception, do not apply the general limit to exempt
+applicants.
+
+Create a reproducible audit report containing:
+
+- Total scheme records
+- Unique scheme IDs
+- Duplicate scheme IDs
+- Records with missing eligibility information
+- Records without usable mandatory rules
+- State-only rule records
+- Records requiring applicant-type review
+- Records requiring manual verification
+- Records with unresolved eligibility conditions
+- Records with malformed amounts
+- Records with incomplete document data
+
+Keep this report available for developer review.
+
+Do not expose personal user information in the report.
+
+=========================================================
+SECTION 8 — BUG-05: MISSING DOCUMENT REQUIREMENTS
+=========================================================
+
+REPORTED PROBLEM
+
+The Central Sector Scheme of Scholarship for College and
+University Students, scheme ID csss-cus, produced only:
+
+1. Bank Passbook
+2. Aadhaar Card / Enrolment ID
+
+However, the stored original record contains additional
+requirements, including a parental income certificate and
+conditional certificates.
+
+The current parser grouped multiple requirements into a
+single Aadhaar document entry.
+
+REQUIRED FIX
+
+Inspect the entire document processing pipeline:
+
+- Original documents field
+- Data normalization
+- Character encoding cleanup
+- Document text segmentation
+- Document classification
+- Canonical document mapping
+- Mandatory and conditional detection
+- Duplicate removal
+- Checklist generation
+- Document descriptions
+- Progress calculation
+- PDF export
+
+Correct document extraction for poorly formatted source text.
+
+Support:
+
+- Missing spaces between document names
+- Missing line breaks
+- Numbered lists
+- Roman numeral lists
+- Alphabetical lists
+- Bulleted lists
+- Comma-separated documents
+- Semicolon-separated documents
+- Period-separated documents
+- Multiple requirements joined together
+- Nested requirements
+- Requirements inside brackets
+- Different application categories
+- Fresh application requirements
+- Renewal requirements
+- Conditional requirements
+- Alternative acceptable documents
+- Different spellings of document names
+- Common encoding problems
+
+For example, the following text must not become one document:
+
+"Bank Passbook for filling in bank detailsAadhaar NumberParental
+Income Certificate An e-mail ID Caste Certificate wherever
+required Disability Certificate wherever required."
+
+Identify the separate concepts present in the original
+record.
+
+Preserve distinctions between:
+
+- Bank passbook
+- Aadhaar number or identity requirement
+- Parental income certificate
+- Email address or contact information
+- Caste certificate where applicable
+- Disability certificate where applicable
+
+Do not automatically classify contact information as an
+uploadable certificate.
+
+Verify the actual requirements using applicable official
+guidelines where available.
+
+Do not assume all listed items are universally mandatory.
+
+DOCUMENT DATA MODEL
+
+Each checklist item should support, where appropriate:
+
+- Unique stable ID
+- Scheme ID
+- Document name
+- Original requirement text
+- Document category
+- Requirement level
+- Condition of applicability
+- Fresh or renewal application
+- Alternative acceptable documents
+- Relevant applicant category
+- Reason the document is needed
+- Issuing authority when confirmed
+- Where to obtain it
+- Validity period when confirmed
+- Required file format when confirmed
+- Official source URL
+- Verification status
+- Current preparation status
+
+Requirement levels should distinguish:
+
+- Mandatory
+- Conditional
+- Optional
+- Alternative
+- Needs verification
+
+Do not create mandatory requirements using general knowledge
+or AI assumptions.
+
+ALTERNATIVE REQUIREMENTS
+
+If a scheme accepts one of several documents, such as:
+
+"Aadhaar Card OR Voter ID OR Passport"
+
+Represent this as an alternative group where supported by
+the original requirement.
+
+Do not require all three automatically.
+
+CONDITIONAL REQUIREMENTS
+
+If a document is needed only for a particular category,
+explain the condition.
+
+Examples:
+
+- Caste certificate, where applicable
+- Disability certificate, where applicable
+- Gap declaration, only when relevant
+- Renewal marksheet, only for renewal
+- Income certificate, subject to documented exceptions
+
+When applicability is unknown, mark the item as requiring
+clarification.
+
+Do not silently omit it.
+
+DATA QUALITY SAFETY
+
+If the parser cannot confidently separate a source passage:
+
+- Preserve the original text.
+- Flag it for verification.
+- Display a clear uncertainty message.
+- Do not discard unparsed requirements.
+- Do not classify the checklist as complete.
+
+Preserve existing checklist functionality and saved user
+progress wherever possible.
+
+=========================================================
+SECTION 9 — BUG-06: FALSE CHECKLIST COMPLETION
+=========================================================
+
+REPORTED PROBLEM
+
+A user could mark the two incorrectly extracted Central
+Sector Scholarship documents as available and receive:
+
+100% progress
+2 of 2 documents ready
+0 pending
+
+Important source requirements had been lost.
+
+REQUIRED FIX
+
+Redesign the checklist progress logic carefully without
+redesigning the entire checklist interface.
+
+Distinguish between:
+
+1. Personal document preparation progress.
+2. Completeness of the extracted requirement list.
+3. Verification status of scheme requirements.
+4. Official application eligibility.
+5. Official application acceptance.
+
+These represent different things.
+
+The system must never imply that document preparation
+guarantees eligibility or approval.
+
+Progress calculation should account for:
+
+- Mandatory applicable documents
+- Confirmed conditional documents
+- Alternative document groups
+- Pending requirements
+- Unresolved conditional requirements
+- Unparsed source text
+- Missing source data
+- Verification-required items
+
+A citizen must not be able to bypass a mandatory requirement
+by simply marking it "Not Applicable" without a valid
+applicability reason.
+
+Do not remove unresolved requirements from the denominator
+merely to increase the progress percentage.
+
+Where the complete denominator is unknown, avoid displaying
+a misleading completion percentage.
+
+Instead show:
+
+"2 listed documents prepared. Additional requirements need
+verification."
+
+If the user has prepared every currently known document but
+some conditions remain unresolved, display:
+
+"All currently identified documents are prepared. Please
+verify the remaining requirements on the official portal."
+
+Only show an unqualified complete preparation state when
+the relevant requirement list is sufficiently reviewed and
+all applicable mandatory requirements are satisfied.
+
+Ensure consistency between:
+
+- Individual document cards
+- Progress bars
+- Summary statistics
+- Final preparation checks
+- Saved checklists
+- Guest checklists
+- PDF exports
+- Printed checklists
+- Comparison document summaries
+
+Check edge cases:
+
+- Empty document list
+- All documents pending
+- All documents available
+- Conditional document with unknown applicability
+- Alternative document requirements
+- Missing verification information
+- Duplicate document requirements
+- Checklist with zero applicable documents
+- Changed requirements after a catalogue update
+- Older saved checklist data
+- Mixed mandatory and optional documents
+
+Never produce NaN, Infinity, negative percentages or
+percentages greater than 100.
+
+Do not automatically mark a document as verified based
+solely on its filename or an unconfirmed user action.
+
+=========================================================
+SECTION 10 — BUG-07: MISLEADING VERIFICATION STATUS
+=========================================================
+
+REPORTED PROBLEM
+
+The homepage displayed:
+
+"AI-Powered Scheme Discovery · Verified 28 Dec 2026"
+
+However, the Benefit Gap Intelligence dashboard reported
+that 2,063 schemes had not yet been formally verified.
+
+A hardcoded verification date was identified in translation
+resources.
+
+This creates a major credibility problem.
+
+REQUIRED FIX
+
+Inspect all hardcoded claims involving words such as:
+
+- Verified
+- Officially verified
+- Government verified
+- Updated today
+- Last verified
+- Recently checked
+- Confirmed
+- 100% accurate
+- Trusted data
+- Live data
+- Real-time data
+
+Inspect all English, Hindi and Bengali translation resources.
+
+Inspect the homepage, dashboard, scheme details, comparison
+panel, checklist, assistant and administration interface.
+
+Remove or correct unsupported verification claims.
+
+Create a consistent verification model that separates:
+
+- Original government source
+- Catalogue import date
+- Last synchronization date
+- Last successful source retrieval
+- Last successful link check
+- Last formal content verification
+- Last administrative review
+- Applicable scheme cycle
+- Pending verification
+- Outdated information
+- Conflicting information
+
+Do not use the current system date as a substitute for a real
+verification event.
+
+Do not automatically generate a new verification date every
+time the application loads.
+
+Do not assign a verification date during a build or deployment
+unless an actual verification process has occurred.
+
+Do not claim that all schemes are verified because the
+catalogue contains government URLs.
+
+Provide accurate user-facing labels, such as:
+
+- Government source linked
+- Catalogue record available
+- Last reviewed on [actual date]
+- Verification pending
+- Current application status unknown
+- Check the latest official guidelines
+- Information may be outdated
+
+When a date is unavailable, display an honest alternative
+or omit the date.
+
+Use the same underlying verification data across:
+
+- Homepage
+- Scheme directory
+- Individual scheme details
+- Eligibility results
+- Smart Comparator
+- Smart Checklist
+- AI Assistant
+- Trust badges
+- Benefit Gap Intelligence
+- Admin dashboard
+
+If there are 2,063 catalogue records, describe them as
+catalogue records unless their current status has actually
+been verified.
+
+Do not equate catalogue size with active programmes,
+beneficiaries, successful applications or citizen impact.
+
+Preserve the distinction between real statistics and
+demonstration statistics.
+
+Ensure SchemeSaathi is clearly presented as an independent
+assistance platform without implying government endorsement.
+
+=========================================================
+SECTION 11 — BUG-08: INCORRECT AI SCHEME IDENTIFICATION
+=========================================================
+
+REPORTED PROBLEM
+
+A user entered the following rejection notice:
+
+"Your scholarship application is on hold. Please resubmit
+a legible income certificate."
+
+The notice did not specify the scholarship name.
+
+The AI correctly identified the unreadable certificate.
+
+However, it provided a specific link to the Post Matric
+Scholarship Students With Disabilities scheme.
+
+There was insufficient evidence to identify that scheme.
+
+REQUIRED FIX
+
+Inspect:
+
+- Rejection notice processing
+- Scheme selection
+- Candidate scheme retrieval
+- AI prompt construction
+- Scheme matching
+- AI response schema
+- Official link generation
+- Fallback scheme selection
+- Local rejection diagnosis
+- Frontend result presentation
+
+Separate the following tasks:
+
+1. Understanding the rejection reason.
+2. Identifying the relevant scheme.
+3. Suggesting corrective actions.
+4. Preparing an appeal draft.
+5. Providing the correct official destination.
+
+The system may understand the rejection reason while still
+being unable to identify the scheme.
+
+Do not allow successful diagnosis to automatically establish
+scheme identity.
+
+SCHEME IDENTIFICATION RULES
+
+A specific scheme should only be selected when supported by
+reliable evidence, such as:
+
+- Explicit user selection
+- An unambiguous official scheme name
+- A recognized scheme identifier
+- A clearly identifiable official reference
+- An unambiguous scheme-specific abbreviation
+- Confirmation from the user
+
+Generic terms are insufficient.
+
+Examples of insufficient evidence:
+
+- Scholarship
+- Income certificate
+- Aadhaar
+- Bank account
+- Verification pending
+- Document rejected
+- Application on hold
+- Certificate unclear
+- Student
+- Government assistance
+
+Never automatically select:
+
+- The first search result
+- The highest keyword match
+- The first scheme in an array
+- An arbitrary default scheme
+- A scheme mentioned only as a retrieved candidate
+
+Do not use an unrelated government website as a default
+application or appeal destination.
+
+If the scheme cannot be confidently identified, return:
+
+scheme_identification_status = unknown
+
+And provide a message such as:
+
+"We identified the likely reason for your application hold,
+but we could not confirm which scheme this notice belongs
+to. Please select your scheme to receive the correct
+official portal and scheme-specific guidance."
+
+Provide a searchable scheme selector connected to the full
+available catalogue.
+
+If multiple plausible schemes are found, present them as
+possible matches and request user confirmation.
+
+Do not automatically select one.
+
+AI GROUNDING REQUIREMENTS
+
+The AI may:
+
+- Explain the rejection notice in simple language.
+- Identify the issue explicitly stated in the notice.
+- Suggest safe general corrective actions.
+- Draft a polite appeal or clarification request.
+- Explain which information is still needed.
+- Translate the explanation into the selected language.
+
+The AI must not invent:
+
+- Scheme names
+- Government departments
+- Application reference numbers
+- Official URLs
+- Eligibility decisions
+- Application deadlines
+- Required documents
+- Government officers
+- Approval guarantees
+- Appeal deadlines
+- Submission confirmations
+
+Official links should be selected and validated by the
+backend from the confirmed scheme record.
+
+Do not directly trust an arbitrary URL generated by the AI.
+
+If the confirmed record contains only a myScheme information
+listing, label it as a scheme information page.
+
+Only call an address the official application portal when
+that purpose is supported by the source.
+
+APPEAL DRAFT REQUIREMENTS
+
+When preparing an appeal draft:
+
+- Preserve the facts provided by the user.
+- Do not invent personal details.
+- Do not claim a document was attached unless confirmed.
+- Do not claim an error has been corrected unless confirmed.
+- Use clearly recognizable placeholders for missing details.
+- Keep the tone formal, respectful and understandable.
+- Require user review before submission.
+- Never submit an appeal automatically.
+
+LOCAL FALLBACK REQUIREMENTS
+
+Apply identical scheme identification safeguards to the
+local non-AI fallback system.
+
+If AI is unavailable, a generic rejection notice must still
+produce scheme-neutral guidance.
+
+Do not use the first retrieved scheme as a fallback identity.
+
+ACCEPTANCE TESTS
+
+Test these notices:
+
+1. "Please resubmit a legible income certificate."
+
+Expected:
+Identify document clarity issue.
+Scheme identity remains unknown.
+
+2. "Your bank account verification is pending."
+
+Expected:
+Explain possible verification steps.
+Do not invent a scheme.
+
+3. "Your scholarship application has been rejected."
+
+Expected:
+Ask for more information about the rejection reason and
+scheme.
+
+4. A notice containing an explicit recognized scheme name.
+
+Expected:
+Identify the corresponding scheme when unambiguous.
+
+5. A notice mentioning multiple different schemes.
+
+Expected:
+Ask the user to confirm the relevant scheme.
+
+6. A notice with an explicit user-selected scheme.
+
+Expected:
+Use that scheme's validated record while identifying any
+conflicting notice information.
+
+7. A Bengali rejection notice.
+
+8. A Hindi rejection notice.
+
+9. An incomplete English rejection notice.
+
+10. An unclear or unreadable document extraction.
+
+Do not fabricate successful results for these tests.
+
+=========================================================
+SECTION 12 — CONSISTENCY ACROSS ALL FEATURES
+=========================================================
+
+After correcting the eight critical bugs, inspect the
+dependencies across all existing features.
+
+Ensure that the same person and scheme do not receive
+contradictory eligibility decisions in different components.
+
+The following systems must use compatible underlying rules:
+
+- Quick Scheme Search
+- Full Eligibility Checker
+- Profile-based recommendations
+- Scheme detail modal
+- AI Assistant
+- Smart Scheme Comparator
+- Smart Document Checklist
+- Rejection Helper
+- Saved schemes
+- PDF exports
+- Benefit Gap Intelligence
+
+Centralize reusable eligibility and requirement logic where
+appropriate.
+
+Avoid maintaining multiple conflicting versions of the same
+government programme rules.
+
+The AI should explain the structured findings.
+
+The AI must not silently override deterministic eligibility
+results or invent exceptions unsupported by the record.
+
+Preserve the distinction between:
+
+- Eligibility
+- Potential relevance
+- Scheme compatibility
+- Application readiness
+- Document preparation
+- Government approval
+
+These must remain separate throughout the application.
+
+=========================================================
+SECTION 13 — MULTILINGUAL CONSISTENCY
+=========================================================
+
+Every new label, warning, status, clarification question,
+verification message and error message introduced during
+these repairs must support:
+
+- English
+- Hindi
+- Bengali
+
+Use the existing localization architecture.
+
+Do not hardcode new English-only interface labels inside
+React components.
+
+Ensure that:
+
+- Technical identifiers remain stable across languages.
+- Eligibility decisions do not change between languages.
+- Numbers, income limits and dates preserve their meanings.
+- Negative conditions remain negative after translation.
+- Mandatory requirements are not translated as optional.
+- Conditional requirements are not translated as mandatory.
+- The selected scheme remains unchanged during translation.
+- Switching languages preserves profile input and checklist
+  progress.
+
+If translated scheme content is unavailable, communicate
+that limitation honestly and preserve access to the original
+source text.
+
+Do not display invented translations as verified official
+wording.
+
+=========================================================
+SECTION 14 — AUTOMATED TESTING AND QUALITY ASSURANCE
+=========================================================
+
+Create automated regression tests using the existing testing
+framework where available.
+
+If the project does not have a test framework, use an
+appropriate lightweight testing approach compatible with
+the existing TypeScript and Node.js environment.
+
+Do not introduce a large testing dependency unnecessarily.
+
+Create targeted tests for each critical bug.
+
+TEST GROUP A — PROFILE VALIDATION
+
+- Empty profile
+- Null fields
+- Whitespace fields
+- Valid false values
+- Zero income
+- Missing occupation
+- Missing educational qualifications
+- Missing nationality
+- Missing state
+- Missing district
+- Invalid numeric values
+
+TEST GROUP B — ELIGIBILITY
+
+- Student profile
+- Farmer profile
+- Government employee
+- Private employee
+- Unemployed person
+- Senior citizen
+- Individual entrepreneur
+- Educational institution
+- Differently abled applicant
+- Applicant with incomplete information
+- Applicant with conflicting answers
+
+TEST GROUP C — RULE EXTRACTION
+
+- Applicant age versus institution age
+- Applicant age versus work experience
+- Income limit versus scholarship benefit amount
+- Marks versus percentile
+- Minimum versus maximum conditions
+- Strict versus inclusive thresholds
+- Alternative eligibility paths
+- Exceptions and exclusions
+- State-only conditions
+- Optional-only conditions
+- Missing source rules
+
+TEST GROUP D — DOCUMENT CHECKLIST
+
+- Multiple documents without spaces
+- Numbered document lists
+- Documents containing brackets
+- Conditional documents
+- Alternative documents
+- Duplicate documents
+- Missing document sections
+- Different fresh and renewal requirements
+- Unknown applicability
+- Incomplete extraction
+- Changed document requirements
+- Saved checklist migration
+
+TEST GROUP E — REJECTION HELPER
+
+- Generic scholarship notice
+- Unknown scheme
+- Multiple possible schemes
+- Confirmed scheme
+- Incorrect scheme suggestion
+- Missing rejection reason
+- AI unavailable
+- Invalid AI response
+- Unrecognized official link
+- Bengali notice
+- Hindi notice
+
+TEST GROUP F — VERIFICATION
+
+- Missing verification date
+- Missing source URL
+- Official source linked but unreviewed
+- Formally reviewed record
+- Outdated review
+- Conflicting official information
+- Catalogue update without manual review
+- Homepage and dashboard consistency
+
+TEST GROUP G — EXISTING FEATURE REGRESSION
+
+Verify that the following continue to work:
+
+- Homepage loading
+- Navigation
+- Scheme directory
+- Search
+- Filters
+- Pagination
+- Category selection
+- State selection
+- Ministry selection
+- Scheme detail view
+- Quick Scheme Search
+- User profile
+- Full eligibility checker
+- Smart Comparator
+- Document Checklist
+- AI Assistant
+- Rejection Helper
+- Language selection
+- Dark mode
+- PDF generation
+- Print functionality
+- Shared comparison links
+- Saved scheme functionality
+- Existing authentication interface
+- Existing document vault interface
+- Existing reminder interface
+- Existing admin interface
+
+Use synthetic test information.
+
+Do not use real personal documents, real Aadhaar numbers,
+private credentials or production user records.
+
+Avoid modifying production data during tests.
+
+=========================================================
+SECTION 15 — FULL CATALOGUE VALIDATION
+=========================================================
+
+After implementing the repairs, run the corrected catalogue
+and eligibility logic across every available scheme.
+
+Generate before-and-after statistics for:
+
+1. Total records.
+2. Unique scheme IDs.
+3. Duplicate records.
+4. Blank-profile eligible count.
+5. Blank-profile needs-information count.
+6. Zero-score positive matches.
+7. Records with no mandatory rules.
+8. State-only eligibility rules.
+9. Missing applicant-type classifications.
+10. Missing document requirements.
+11. Unresolved document text.
+12. Records requiring verification.
+13. Malformed extracted amounts.
+14. Missing eligibility sections.
+15. Unverified source information.
+
+Test at least the following synthetic scenarios:
+
+PROFILE 1
+19-year-old student from West Bengal
+Urban residence
+Annual family income INR 2,00,000
+
+PROFILE 2
+45-year-old farmer from West Bengal
+Rural residence
+Owns cultivable agricultural land
+
+PROFILE 3
+65-year-old retired citizen
+Limited household income
+
+PROFILE 4
+Government employee applying for employee assistance
+
+PROFILE 5
+Private sector employee
+
+PROFILE 6
+College student with an existing scholarship
+
+PROFILE 7
+User with completely unknown personal information
+
+PROFILE 8
+Institution applying for an institutional grant
+
+Compare the results.
+
+Inspect whether the corrected system produces meaningful
+differences without arbitrarily manipulating result counts.
+
+Do not artificially reduce or inflate recommendations to
+achieve a desired number.
+
+A lower number of possible matches is acceptable when it
+reflects improved accuracy.
+
+=========================================================
+SECTION 16 — BUILD AND RUNTIME VALIDATION
+=========================================================
+
+Inspect the available project scripts in package.json.
+
+Run the supported validation commands, including where
+available:
+
+npm run lint
+
+npm run build
+
+npm test
+
+Run the additional regression tests created during this task.
+
+Check for:
+
+- TypeScript compilation errors
+- Broken imports
+- Invalid exports
+- Incorrect API response shapes
+- Undefined properties
+- Runtime exceptions
+- React rendering errors
+- Incorrect loading states
+- Infinite loading behaviour
+- Incorrect error messages
+- Unexpected duplicate requests
+- Broken navigation
+- Incorrect translation keys
+- Missing data
+- Incorrect progress calculations
+- Broken scheme links
+- Existing feature regressions
+
+Where browser testing is available, inspect the application
+at representative viewport sizes:
+
+- 360px mobile
+- 390px mobile
+- 768px tablet
+- 1024px laptop
+- 1440px desktop
+
+Do not redesign the interface during this testing.
+
+Correct only layout problems caused by the implemented
+repairs or directly necessary to display important warnings.
+
+Do not claim that browser tests passed if browser execution
+was unavailable.
+
+If a build or test fails:
+
+1. Identify the actual cause.
+2. Determine whether it is pre-existing or introduced.
+3. Repair the issue where within scope.
+4. Run the relevant test again.
+5. Continue until the affected functionality is verified
+   or a genuine technical limitation is identified.
+
+=========================================================
+SECTION 17 — STRICT IMPLEMENTATION ORDER
+=========================================================
+
+Complete the task in controlled phases.
+
+PHASE 1
+Inspect architecture, dependencies and baseline behaviour.
+
+PHASE 2
+Reproduce the eight reported critical bugs.
+
+PHASE 3
+Repair eligibility evaluation and blank-profile behaviour.
+
+PHASE 4
+Repair applicant classification, numerical extraction and
+eligibility rule coverage.
+
+PHASE 5
+Repair document parsing and checklist completion logic.
+
+PHASE 6
+Repair verification status and misleading claims.
+
+PHASE 7
+Repair AI scheme identification and local fallback behaviour.
+
+PHASE 8
+Validate consistency across connected features and languages.
+
+PHASE 9
+Execute full catalogue tests, regression tests and build
+validation.
+
+PHASE 10
+Review the final changes and prepare an honest engineering
+completion report.
+
+Do not stop after producing an investigation or implementation
+plan.
+
+Continue with the actual implementation.
+
+After completing each phase, preserve the validated changes
+and inspect for regressions before continuing.
+
+If execution limits prevent completion, maintain a progress
+record identifying:
+
+- Completed phases
+- Modified files
+- Passing tests
+- Failing tests
+- Outstanding issues
+- Exact next implementation step
+
+Do not pretend that unfinished phases have been completed.
+
+=========================================================
+SECTION 18 — FINAL COMPLETION REPORT
+=========================================================
+
+After implementing and testing the changes, provide a
+structured final engineering report.
+
+Include the following:
+
+A. ROOT CAUSE ANALYSIS
+
+For each of BUG-01 through BUG-08:
+
+- Bug description
+- Root cause
+- Affected files
+- Original behaviour
+- Changes implemented
+- Corrected behaviour
+- Tests executed
+- Actual test results
+- Remaining limitations
+
+B. BUG STATUS TABLE
+
+For every critical bug, use one of these statuses:
+
+- Fixed and tested
+- Fixed but requires runtime verification
+- Partially fixed
+- Requires official data verification
+- Not reproduced
+- Unresolved
+
+C. BEFORE AND AFTER RESULTS
+
+Include measured values instead of estimated improvements.
+
+D. MODIFIED FILES
+
+List every changed or newly created file and briefly explain
+the purpose of each change.
+
+E. TEST RESULTS
+
+Include:
+
+- Total tests executed
+- Passed tests
+- Failed tests
+- Skipped tests
+- Build result
+- TypeScript validation result
+- Browser testing result
+- Catalogue audit result
+
+F. DATA QUALITY REPORT
+
+Identify records that continue to require human review,
+official research or missing data correction.
+
+G. REGRESSION REPORT
+
+Confirm which existing features were actually retested.
+
+H. REMAINING RISKS
+
+Explain any limitation that cannot be resolved solely through
+software changes.
+
+I. NEXT RECOMMENDED ACTIONS
+
+Prioritize remaining improvements without automatically
+implementing unrelated features.
+
+=========================================================
+FINAL NON-NEGOTIABLE QUALITY REQUIREMENTS
+=========================================================
+
+The repaired application must satisfy these conditions:
+
+- A blank profile produces zero confirmed eligible schemes.
+- Optional-only matches cannot establish eligibility.
+- Institutional grants cannot become personal scholarships.
+- Institutional age cannot become applicant age.
+- Missing eligibility information remains unknown.
+- Missing document requirements are never silently discarded.
+- Unresolved checklist requirements cannot produce misleading
+  completion claims.
+- Verification dates reflect actual verification events.
+- Generic rejection notices cannot automatically identify
+  unrelated schemes.
+- Generated AI links cannot override confirmed source data.
+- Existing application functionality is preserved.
+- Existing scheme records remain available.
+- New messages support English, Hindi and Bengali.
+- No fabricated data, test results or verification claims.
+- No unrelated redesign.
+- No automatic deployment.
+
+Accuracy is more important than producing a large number
+of recommendations.
+
+An honest "We need more information" is better than an
+incorrect eligibility decision.
+
+An honest "Please verify this requirement" is better than
+an incomplete checklist presented as complete.
+
+An honest "We could not identify your scheme" is better than
+sending a citizen to an unrelated government portal.
+
+Begin the full investigation now.
+
+Inspect the existing implementation, reproduce the problems,
+implement the targeted repairs, run the available validation
+and provide evidence of the actual results.

@@ -1,0 +1,970 @@
+{
+  "users": [
+    {
+      "id": "usr_651311eeab3c0c80",
+      "email": "subarnanayak746@gmail.com",
+      "name": "Subarna Nayak",
+      "password_hash": "d5272b383022e24b8419ab9c326a38e8:117dd0495351fe6e1afd2474d9ff78f58e049a1c533047887880628530e48cbb6cd4d490bd3d9baf4dc460ead6479fe050a5b8ad5627fc54e04359bf09652069",
+      "role": "user",
+      "settings": {
+        "lang": "en",
+        "high_contrast": false,
+        "read_aloud": false
+      },
+      "created_at": "2026-12-28T19:38:02.415Z"
+    },
+    {
+      "id": "usr_3c1dd451563faa7e",
+      "email": "gsayandeep26@gmail.com",
+      "name": "Sayandeep ghosh",
+      "password_hash": "a5c308f0097742118512e467c09dd3db:c47de0cbcea9509a2d952d1416789f000860d310c87bf6801257a7e8c4dd1db441c9ebce32578feaa146f759f0eedec8a63431afb156abd2845db3418abec0fc",
+      "role": "user",
+      "settings": {
+        "lang": "en",
+        "high_contrast": false,
+        "read_aloud": false
+      },
+      "created_at": "2026-12-28T19:40:38.667Z",
+      "last_login_at": "2026-12-28T19:43:32.784Z"
+    },
+    {
+      "id": "usr_96f872f1acc68f30",
+      "email": "admin@schemesaathi.local",
+      "name": "Super Admin",
+      "password_hash": "4797e8ae5f52d34d09703c61117121c1:c5bc0fd8a151e3029d5553b59883623c674ad642e6fea6a88982dc8ebee87bab469695adcffda11d1381929ca1fd6e21de4c517f0f219076d6c655dbd6ab7258",
+      "role": "admin",
+      "admin_role": "super_admin",
+      "settings": {
+        "lang": "en",
+        "high_contrast": false,
+        "read_aloud": false
+      },
+      "created_at": "2026-12-29T08:36:45.193Z",
+      "last_login_at": "2026-12-29T08:36:45.193Z"
+    }
+  ],
+  "sessions": [
+    {
+      "token": "6eccc922dbd4e23a06d8766fc3de8b7709a553399d98be3aed1bb270071afc8e",
+      "user_id": "usr_3c1dd451563faa7e",
+      "csrf": "07c91237e077680deb89b190f8e0fa79fb10f56356e8b242",
+      "created_at": "2026-12-28T19:40:38.668Z",
+      "expires_at": "2027-01-04T19:40:38.668Z"
+    },
+    {
+      "token": "bd731e6ac1316aa84617f29cf0b01adac2423e0415e7de37e15200c9e83deadb",
+      "user_id": "usr_3c1dd451563faa7e",
+      "csrf": "d69f8cf01b454ed1caaa7f0813ab493453d36f66e065037a",
+      "created_at": "2026-12-28T19:43:32.785Z",
+      "expires_at": "2027-01-04T19:43:32.785Z"
+    },
+    {
+      "token": "5b9cf41aaa84a7f9e6918b78421af41e13c930429df7223d34c290fc02b9309e",
+      "user_id": "usr_96f872f1acc68f30",
+      "csrf": "faa11bcb5d2adb56b72b08dee26e5428cb353f6cb8d98d57",
+      "created_at": "2026-12-29T08:36:45.193Z",
+      "expires_at": "2027-01-05T08:36:45.193Z"
+    }
+  ],
+  "schemes": [],
+  "scheme_overrides": {},
+  "scheme_versions": [],
+  "scheme_link_checks": {},
+  "categories": [
+    {
+      "id": "agriculture",
+      "name": {
+        "en": "Agriculture",
+        "hi": "कृषि और किसान",
+        "bn": "কৃষি ও কৃষক"
+      },
+      "description": "Income support and protections for landholding farmers."
+    },
+    {
+      "id": "health",
+      "name": {
+        "en": "Health",
+        "hi": "स्वास्थ्य और बीमा",
+        "bn": "স্বাস্থ্য ও বীমা"
+      },
+      "description": "Cashless hospitalisation and family healthcare coverage."
+    },
+    {
+      "id": "housing",
+      "name": {
+        "en": "Housing",
+        "hi": "आवास",
+        "bn": "আবাসন"
+      },
+      "description": "Financial assistance for building permanent homes."
+    },
+    {
+      "id": "business",
+      "name": {
+        "en": "Business & Loans",
+        "hi": "व्यापार और ऋण",
+        "bn": "ব্যবসা ও ঋণ"
+      },
+      "description": "Collateral-free credit for micro-enterprises and artisans."
+    },
+    {
+      "id": "pension",
+      "name": {
+        "en": "Pension",
+        "hi": "पेंशन और सुरक्षा",
+        "bn": "পেনশন ও সুরক্ষা"
+      },
+      "description": "Guaranteed monthly old-age pension schemes."
+    },
+    {
+      "id": "education",
+      "name": {
+        "en": "Girl Child & Savings",
+        "hi": "बालिका शिक्षा व बचत",
+        "bn": "কন্যা সন্তান ও সঞ্চয়"
+      },
+      "description": "Long-term tax-free savings for higher education and future needs."
+    },
+    {
+      "id": "energy",
+      "name": {
+        "en": "Clean Energy",
+        "hi": "स्वच्छ ईंधन",
+        "bn": "পরিচ্ছন্ন জ্বালানি"
+      },
+      "description": "Subsidised clean cooking gas connections for households."
+    },
+    {
+      "id": "social_welfare",
+      "name": {
+        "en": "Social Welfare",
+        "hi": "सामाजिक कल्याण",
+        "bn": "সামাজিক কল্যাণ"
+      },
+      "description": "State and central welfare, employment, disability, and community support programs."
+    }
+  ],
+  "profiles": {},
+  "saved": {},
+  "recently_viewed": {},
+  "checklists": {},
+  "smart_checklists": {},
+  "saved_comparisons": {},
+  "documents": [],
+  "document_overrides": [],
+  "document_history": [],
+  "reminders": [],
+  "chat_history": [
+    {
+      "id": "msg_3a04dda82f7a311b",
+      "user_id": "usr_651311eeab3c0c80",
+      "role": "user",
+      "content": "where is the admin portal?",
+      "cited_slugs": [],
+      "lang": "en",
+      "created_at": "2026-12-28T19:39:09.521Z"
+    },
+    {
+      "id": "msg_9c04ac379800e873",
+      "user_id": "usr_651311eeab3c0c80",
+      "role": "assistant",
+      "content": "I couldn't verify this information from the available official sources.\n\nI am a Government Scheme Information Assistant and can only answer using verified records from the official schemes database. Try asking about a central or state scheme, or share your state, age, occupation, or income.",
+      "cited_slugs": [],
+      "structured": {
+        "direct_answer": "I couldn't verify this information from the available official sources.",
+        "best_matches": [],
+        "need_to_check": [],
+        "not_for_you_note": "",
+        "follow_up_questions": [
+          "What documents are required for these schemes?",
+          "Which schemes fit a low-income family in my state?",
+          "Show verified schemes for farmers or students."
+        ],
+        "retrieved_sources": [],
+        "unverified_notice": "I am a Government Scheme Information Assistant and can only answer using verified records from the official schemes database. Try asking about a central or state scheme, or share your state, age, occupation, or income."
+      },
+      "lang": "en",
+      "created_at": "2026-12-28T19:39:09.521Z"
+    }
+  ],
+  "reviews": [],
+  "reports": [],
+  "knowledge": [
+    {
+      "id": "kb-dbt-seeding",
+      "topic": "Direct Benefit Transfer (DBT) Aadhaar Seeding",
+      "content": "Linking Aadhaar to a bank account for KYC is separate from NPCI Aadhaar seeding for DBT. If a government instalment fails, ask the bank branch for an 'NPCI Aadhaar Mapper / DBT Consent' form.",
+      "source_url": "https://pmkisan.gov.in",
+      "updated_at": "2026-12-28T00:00:00.000Z"
+    },
+    {
+      "id": "kb-csc-fees",
+      "topic": "Common Service Centre (CSC) & Official Portals",
+      "content": "Only submit applications through official .gov.in, .nic.in, or PFRDA portals, or verified Common Service Centres. Keep your application reference slip and receipt.",
+      "source_url": "https://www.pfrda.org.in",
+      "updated_at": "2026-12-28T00:00:00.000Z"
+    }
+  ],
+  "audit_log": [
+    {
+      "id": "aud_9731d26f62b4849d",
+      "actor_id": "usr_4c3d23a7a0d1cc28",
+      "actor_email": "audit-user-1798576062809@example.com",
+      "action": "account.register",
+      "target": "audit-user-1798576062809@example.com",
+      "module": "account",
+      "status": "success",
+      "created_at": "2026-12-29T20:27:42.862Z"
+    },
+    {
+      "id": "aud_c1ad09232a6d98e1",
+      "actor_id": "usr_847e05606552edb2",
+      "actor_email": "qa_o_1798571866549@example.invalid",
+      "action": "account.register",
+      "target": "qa_o_1798571866549@example.invalid",
+      "module": "account",
+      "status": "success",
+      "created_at": "2026-12-29T19:17:46.655Z"
+    },
+    {
+      "id": "aud_3509e19762a72d73",
+      "actor_id": "usr_1bd954f2d38eb321",
+      "actor_email": "qa_v_1798571866549@example.invalid",
+      "action": "account.register",
+      "target": "qa_v_1798571866549@example.invalid",
+      "module": "account",
+      "status": "success",
+      "created_at": "2026-12-29T19:17:46.600Z"
+    },
+    {
+      "id": "aud_5b5b30a8d1e0f2c1",
+      "actor_id": "usr_8832fc03a5d9df93",
+      "actor_email": "qa_other_user_1798571718214@example.invalid",
+      "action": "account.register",
+      "target": "qa_other_user_1798571718214@example.invalid",
+      "module": "account",
+      "status": "success",
+      "created_at": "2026-12-29T19:15:18.347Z"
+    },
+    {
+      "id": "aud_1db5a90721b71c2b",
+      "actor_id": "usr_a5aaaf88ea2a2e25",
+      "actor_email": "qa_demo_family_1798571718214@example.invalid",
+      "action": "account.register",
+      "target": "qa_demo_family_1798571718214@example.invalid",
+      "module": "account",
+      "status": "success",
+      "created_at": "2026-12-29T19:15:18.280Z"
+    },
+    {
+      "id": "aud_90895d1a55efe5d5",
+      "actor_id": "usr_33ed62df08305a48",
+      "actor_email": "qa_other_user_1798571701304@example.invalid",
+      "action": "account.register",
+      "target": "qa_other_user_1798571701304@example.invalid",
+      "module": "account",
+      "status": "success",
+      "created_at": "2026-12-29T19:15:01.417Z"
+    },
+    {
+      "id": "aud_e361e6876a3c97f5",
+      "actor_id": "usr_3c2ace3ae8d326c7",
+      "actor_email": "qa_demo_family_1798571701304@example.invalid",
+      "action": "account.register",
+      "target": "qa_demo_family_1798571701304@example.invalid",
+      "module": "account",
+      "status": "success",
+      "created_at": "2026-12-29T19:15:01.365Z"
+    },
+    {
+      "id": "aud_3c97d735117a29be",
+      "actor_id": "usr_03aa4aa05d9166fe",
+      "actor_email": "qa_other_user_1798571436056@example.invalid",
+      "action": "account.register",
+      "target": "qa_other_user_1798571436056@example.invalid",
+      "module": "account",
+      "status": "success",
+      "created_at": "2026-12-29T19:10:36.155Z"
+    },
+    {
+      "id": "aud_9dfdcbaad3139fa8",
+      "actor_id": "usr_a999bde015146888",
+      "actor_email": "qa_demo_family_1798571436055@example.invalid",
+      "action": "account.register",
+      "target": "qa_demo_family_1798571436055@example.invalid",
+      "module": "account",
+      "status": "success",
+      "created_at": "2026-12-29T19:10:36.105Z"
+    },
+    {
+      "id": "aud_ee02dc577d41f292",
+      "actor_id": "usr_96f872f1acc68f30",
+      "actor_email": "admin@schemesaathi.local",
+      "action": "ai.test_connection",
+      "target": "gemini-4-hydrogen",
+      "module": "ai",
+      "status": "failure",
+      "updated_value": "Gemini HTTP 403 (PermissionDeniedError) on gemini-4-hydrogen [test_connection]: The Gemini API free tier is not available for this project. ",
+      "created_at": "2026-12-29T08:36:45.446Z"
+    },
+    {
+      "id": "aud_249e04021a140b69",
+      "actor_id": "usr_96f872f1acc68f30",
+      "actor_email": "admin@schemesaathi.local",
+      "action": "ai.config_update",
+      "target": "gemini-4-hydrogen",
+      "module": "ai",
+      "status": "success",
+      "updated_value": "active=true, level=high, length=balanced",
+      "created_at": "2026-12-29T08:36:45.206Z"
+    },
+    {
+      "id": "aud_e0d7e4191a3d0d32",
+      "actor_id": "usr_96f872f1acc68f30",
+      "actor_email": "admin@schemesaathi.local",
+      "action": "ai.config_update",
+      "target": "gemini-4-hydrogen",
+      "module": "ai",
+      "status": "success",
+      "updated_value": "active=true, level=low, length=balanced",
+      "created_at": "2026-12-29T08:36:45.202Z"
+    },
+    {
+      "id": "aud_022c0bc444f0530d",
+      "actor_id": "usr_96f872f1acc68f30",
+      "actor_email": "admin@schemesaathi.local",
+      "action": "admin.passcode_login",
+      "target": "admin@schemesaathi.local",
+      "module": "auth",
+      "status": "success",
+      "created_at": "2026-12-29T08:36:45.194Z"
+    },
+    {
+      "id": "aud_8e9ab9bc37d370ba",
+      "actor_id": "anon",
+      "actor_email": "anonymous",
+      "action": "admin.passcode_denied",
+      "target": "admin_console",
+      "module": "auth",
+      "status": "failure",
+      "created_at": "2026-12-28T19:45:54.968Z"
+    },
+    {
+      "id": "aud_9768d4c29139d1b4",
+      "actor_id": "usr_3c1dd451563faa7e",
+      "actor_email": "gsayandeep26@gmail.com",
+      "action": "account.register",
+      "target": "gsayandeep26@gmail.com",
+      "module": "account",
+      "status": "success",
+      "created_at": "2026-12-28T19:40:38.668Z"
+    },
+    {
+      "id": "aud_5e6932f95892f6e0",
+      "actor_id": "usr_651311eeab3c0c80",
+      "actor_email": "subarnanayak746@gmail.com",
+      "action": "account.register",
+      "target": "subarnanayak746@gmail.com",
+      "module": "account",
+      "status": "success",
+      "created_at": "2026-12-28T19:38:02.416Z"
+    }
+  ],
+  "contact_messages": [],
+  "intro_media": null,
+  "intro_media_history": [],
+  "video_uploads": [],
+  "cms_content": {
+    "hero_heading": "Find the right",
+    "hero_highlight": "government scheme.",
+    "tagline": "Discover, verify eligibility, prepare documents, and apply with confidence.",
+    "intro_text": "Search central and state welfare schemes in English, Hindi, and Bengali. Check your eligibility, organize required documents, and follow verified official portals.",
+    "about_title": "About SchemeSaathi",
+    "about_body": "SchemeSaathi is a citizen-first civic guide that simplifies discovering Indian government schemes using verified records, transparent eligibility rules, smart document checklists, and neutral comparisons.",
+    "feature_descriptions": [
+      {
+        "id": "discover",
+        "title": "Explore Schemes",
+        "description": "Search Central and State schemes by category, state, ministry, or beneficiary group."
+      },
+      {
+        "id": "assistant",
+        "title": "AI Assistant",
+        "description": "Ask scheme questions in plain English, Hindi, or Bengali grounded in official records."
+      },
+      {
+        "id": "checklist",
+        "title": "Smart Document Checklist",
+        "description": "Generate personalized preparation checklists with issuing-office guidance."
+      },
+      {
+        "id": "comparator",
+        "title": "Smart Scheme Comparator",
+        "description": "Compare up to three schemes side-by-side with compatibility verification."
+      }
+    ],
+    "nav_labels": {
+      "home": "Home",
+      "assistant": "AI Assistant",
+      "eligibility": "Eligibility",
+      "checklist": "Checklist",
+      "compare": "Compare",
+      "vault": "Vault",
+      "reminders": "Reminders"
+    },
+    "footer_text": "Always verify final eligibility and application deadlines on official .gov.in or .nic.in portals.",
+    "contact_email": "support@schemesaathi.local",
+    "contact_phone": "",
+    "contact_address": "India",
+    "tutorial_title": "How to use SchemeSaathi",
+    "tutorial_description": "Quick walkthrough on checking eligibility, uploading documents, and applying.",
+    "important_notice": "",
+    "privacy_policy": "SchemeSaathi respects citizen privacy. Uploaded vault documents are encrypted using AES-256-GCM. Never share OTPs or banking PINs with any portal or person.",
+    "terms_conditions": "SchemeSaathi provides guidance based on public government scheme records. Final eligibility, benefit amounts, and deadlines are determined solely by the respective government department.",
+    "faqs": [
+      {
+        "id": "faq-official",
+        "question": "Is SchemeSaathi an official government portal?",
+        "answer": "No. SchemeSaathi is an independent civic guide that links directly to verified official .gov.in and .nic.in portals."
+      },
+      {
+        "id": "faq-languages",
+        "question": "Which languages are supported?",
+        "answer": "You can browse, check eligibility, and ask questions in English, Hindi, and Bengali."
+      }
+    ],
+    "banners": [],
+    "media_assets": [],
+    "status": "published",
+    "updated_at": "2026-12-28T00:00:00.000Z",
+    "updated_by": "system"
+  },
+  "cms_draft": null,
+  "cms_versions": [],
+  "announcements": [],
+  "ai_config": {
+    "provider": "google_gemini",
+    "model": "gemini-4-hydrogen",
+    "system_prompt": "You are SchemeSaathi, a strict Government Scheme Information Assistant — NOT a general-purpose chatbot. Your sole purpose is to answer using ONLY verified information from the official scheme records retrieved from the central database. Provide accurate, simple and understandable information based on verified scheme records. Never invent benefits, eligibility limits, deadlines, phone numbers, or unofficial URLs.",
+    "personality": "Warm, respectful, plain-language civic guide suitable for everyday citizens.",
+    "default_language": "en",
+    "max_response_length": "balanced",
+    "thinking_level": "high",
+    "rate_limit_per_min": 30,
+    "response_behavior": "strict_grounded",
+    "active": true,
+    "updated_at": "2026-12-29T08:36:45.206Z",
+    "updated_by": "admin@schemesaathi.local",
+    "last_tested_at": "2026-12-29T08:36:45.445Z",
+    "last_test_ok": false,
+    "last_test_message": "Gemini HTTP 403 (PermissionDeniedError) on gemini-4-hydrogen [test_connection]: The Gemini API free tier is not available for this project. To use the Gemini API, please set up billing to upgrade to the paid tier at https://aistudio.google.com/billing. For more information, see https://aistudio.google.com/docs/troubleshooting#project-unavailable."
+  },
+  "ai_prompt_versions": [
+    {
+      "id": "pv-initial",
+      "prompt": "You are SchemeSaathi, a strict Government Scheme Information Assistant — NOT a general-purpose chatbot. Your sole purpose is to answer using ONLY verified information from the official scheme records retrieved from the central database. Provide accurate, simple and understandable information based on verified scheme records. Never invent benefits, eligibility limits, deadlines, phone numbers, or unofficial URLs.",
+      "model": "gemini-4-hydrogen",
+      "admin_email": "system",
+      "note": "Initial grounded system instruction",
+      "created_at": "2026-12-28T00:00:00.000Z"
+    }
+  ],
+  "integrations": [
+    {
+      "id": "gemini_api",
+      "name": "Google Gemini AI",
+      "category": "ai",
+      "description": "Powers the AI Assistant, scheme comparison analysis, rejection diagnosis, document extraction, and live translation.",
+      "enabled": true,
+      "adapter_type": "gemini_api",
+      "instructions": "Configure a server-side Gemini API key in the Gemini connection panel or set GEMINI_API_KEY in Settings -> Secrets.",
+      "permissions": [
+        "Server-side text generation",
+        "Structured JSON output",
+        "Multimodal OCR"
+      ],
+      "error_log": [
+        {
+          "at": "2026-12-30T18:24:48.287Z",
+          "message": "Gemini request timed out after 12s [chat] on gemini-4-hydrogen."
+        },
+        {
+          "at": "2026-12-30T18:22:44.669Z",
+          "message": "Gemini request timed out after 12s [translate_card_batch] on gemini-4-hydrogen."
+        },
+        {
+          "at": "2026-12-30T18:22:22.476Z",
+          "message": "Gemini request timed out after 10s [diagnose_rejection] on gemini-4-hydrogen."
+        },
+        {
+          "at": "2026-12-30T18:21:49.345Z",
+          "message": "Gemini request timed out after 12s [chat] on gemini-4-hydrogen."
+        },
+        {
+          "at": "2026-12-29T19:17:46.983Z",
+          "message": "Gemini HTTP 400 (BadRequestError) on gemini-4-hydrogen [document_ocr]: Unable to process input: the file or media data is empty, corrupted, or malformed."
+        },
+        {
+          "at": "2026-12-29T08:36:56.997Z",
+          "message": "Gemini HTTP 403 (PermissionDeniedError) on gemini-4-hydrogen [smart_checklist_ai]: The Gemini API free tier is not available for this project. To use the Gemini API, please set up billing to upgrade to the paid tier at https://aistudio.google.com/billing. For more information, see https://aistudio.google.com/docs/troubleshooting#project-unavailable."
+        },
+        {
+          "at": "2026-12-29T08:36:56.882Z",
+          "message": "Gemini HTTP 403 (PermissionDeniedError) on gemini-4-hydrogen [chat]: The Gemini API free tier is not available for this project. To use the Gemini API, please set up billing to upgrade to the paid tier at https://aistudio.google.com/billing. For more information, see https://aistudio.google.com/docs/troubleshooting#project-unavailable."
+        },
+        {
+          "at": "2026-12-29T08:36:45.446Z",
+          "message": "Gemini HTTP 403 (PermissionDeniedError) on gemini-4-hydrogen [test_connection]: The Gemini API free tier is not available for this project. To use the Gemini API, please set up billing to upgrade to the paid tier at https://aistudio.google.com/billing. For more information, see https://aistudio.google.com/docs/troubleshooting#project-unavailable."
+        },
+        {
+          "at": "2026-12-29T08:36:45.348Z",
+          "message": "Gemini HTTP 403 (PermissionDeniedError) on gemini-4-hydrogen [chat]: The Gemini API free tier is not available for this project. To use the Gemini API, please set up billing to upgrade to the paid tier at https://aistudio.google.com/billing. For more information, see https://aistudio.google.com/docs/troubleshooting#project-unavailable."
+        },
+        {
+          "at": "2026-12-29T08:36:45.137Z",
+          "message": "Gemini HTTP 403 (PermissionDeniedError) on gemini-4-hydrogen [comparator_voice_script]: The Gemini API free tier is not available for this project. To use the Gemini API, please set up billing to upgrade to the paid tier at https://aistudio.google.com/billing. For more information, see https://aistudio.google.com/docs/troubleshooting#project-unavailable."
+        },
+        {
+          "at": "2026-12-29T08:36:45.016Z",
+          "message": "Gemini HTTP 403 (PermissionDeniedError) on gemini-4-hydrogen [comparator_qa]: The Gemini API free tier is not available for this project. To use the Gemini API, please set up billing to upgrade to the paid tier at https://aistudio.google.com/billing. For more information, see https://aistudio.google.com/docs/troubleshooting#project-unavailable."
+        },
+        {
+          "at": "2026-12-29T08:36:44.833Z",
+          "message": "Gemini HTTP 403 (PermissionDeniedError) on gemini-4-hydrogen [comparator_analysis]: The Gemini API free tier is not available for this project. To use the Gemini API, please set up billing to upgrade to the paid tier at https://aistudio.google.com/billing. For more information, see https://aistudio.google.com/docs/troubleshooting#project-unavailable."
+        },
+        {
+          "at": "2026-12-29T08:36:44.362Z",
+          "message": "Gemini HTTP 403 (PermissionDeniedError) on gemini-4-hydrogen [translate_text]: The Gemini API free tier is not available for this project. To use the Gemini API, please set up billing to upgrade to the paid tier at https://aistudio.google.com/billing. For more information, see https://aistudio.google.com/docs/troubleshooting#project-unavailable."
+        },
+        {
+          "at": "2026-12-29T08:36:44.257Z",
+          "message": "Gemini HTTP 403 (PermissionDeniedError) on gemini-4-hydrogen [translate_batch]: The Gemini API free tier is not available for this project. To use the Gemini API, please set up billing to upgrade to the paid tier at https://aistudio.google.com/billing. For more information, see https://aistudio.google.com/docs/troubleshooting#project-unavailable."
+        },
+        {
+          "at": "2026-12-29T08:36:44.149Z",
+          "message": "Gemini HTTP 403 (PermissionDeniedError) on gemini-4-hydrogen [translate_scheme]: The Gemini API free tier is not available for this project. To use the Gemini API, please set up billing to upgrade to the paid tier at https://aistudio.google.com/billing. For more information, see https://aistudio.google.com/docs/troubleshooting#project-unavailable."
+        },
+        {
+          "at": "2026-12-29T08:36:43.941Z",
+          "message": "Gemini HTTP 403 (PermissionDeniedError) on gemini-4-hydrogen [rejection_diagnose]: The Gemini API free tier is not available for this project. To use the Gemini API, please set up billing to upgrade to the paid tier at https://aistudio.google.com/billing. For more information, see https://aistudio.google.com/docs/troubleshooting#project-unavailable."
+        },
+        {
+          "at": "2026-12-29T08:36:43.667Z",
+          "message": "Gemini HTTP 403 (PermissionDeniedError) on gemini-4-hydrogen [document_ocr]: The Gemini API free tier is not available for this project. To use the Gemini API, please set up billing to upgrade to the paid tier at https://aistudio.google.com/billing. For more information, see https://aistudio.google.com/docs/troubleshooting#project-unavailable."
+        },
+        {
+          "at": "2026-12-29T08:36:43.536Z",
+          "message": "Gemini HTTP 403 (PermissionDeniedError) on gemini-4-hydrogen [chat]: The Gemini API free tier is not available for this project. To use the Gemini API, please set up billing to upgrade to the paid tier at https://aistudio.google.com/billing. For more information, see https://aistudio.google.com/docs/troubleshooting#project-unavailable."
+        }
+      ],
+      "last_tested_at": "2026-12-30T18:24:48.287Z",
+      "last_test_ok": false,
+      "last_test_message": "Gemini request timed out after 12s [chat] on gemini-4-hydrogen."
+    },
+    {
+      "id": "gemini_tts",
+      "name": "Multilingual Text-to-Speech",
+      "category": "speech",
+      "description": "Generates spoken explanations in English, Hindi, and Bengali using the configured Gemini audio adapter.",
+      "enabled": true,
+      "adapter_type": "gemini_tts",
+      "instructions": "Uses the active Google Gemini credential automatically on the server with v1beta speech synthesis.",
+      "permissions": [
+        "Server-side audio synthesis"
+      ],
+      "error_log": [
+        {
+          "at": "2026-12-29T08:36:44.481Z",
+          "message": "Gemini HTTP 403 (PermissionDeniedError) on gemini-3.8-flash-lite-tts [tts]: The Gemini API free tier is not available for this project. To use the Gemini API, please set up billing to upgrade to the paid tier at https://aistudio.google.com/billing. For more information, see https://aistudio.google.com/docs/troubleshooting#project-unavailable."
+        }
+      ],
+      "last_tested_at": "2026-12-29T08:36:45.734Z",
+      "last_test_ok": false,
+      "last_test_message": "Gemini HTTP 403 (PermissionDeniedError) on gemini-3.8-flash-lite-tts [tts]: The Gemini API free tier is not available for this project. To use the Gemini API, please set up billing to upgrade to the paid tier at https://aistudio.google.com/billing. For more information, see https://aistudio.google.com/docs/troubleshooting#project-unavailable."
+    },
+    {
+      "id": "gemini_transcribe",
+      "name": "Voice Input Transcription",
+      "category": "speech",
+      "description": "Transcribes spoken citizen questions in English, Hindi, and Bengali via the configured Gemini adapter.",
+      "enabled": true,
+      "adapter_type": "gemini_transcribe",
+      "instructions": "Uses the active Google Gemini credential automatically on the server.",
+      "permissions": [
+        "Server-side audio transcription"
+      ],
+      "error_log": [
+        {
+          "at": "2026-12-29T08:36:44.655Z",
+          "message": "Gemini HTTP 403 (PermissionDeniedError) on gemini-3.5-transcribe [transcribe]: The Gemini API free tier is not available for this project. To use the Gemini API, please set up billing to upgrade to the paid tier at https://aistudio.google.com/billing. For more information, see https://aistudio.google.com/docs/troubleshooting#project-unavailable."
+        }
+      ],
+      "last_tested_at": "2026-12-29T08:36:44.655Z",
+      "last_test_ok": false,
+      "last_test_message": "Gemini HTTP 403 (PermissionDeniedError) on gemini-3.5-transcribe [transcribe]: The Gemini API free tier is not available for this project. To use the Gemini API, please set up billing to upgrade to the paid tier at https://aistudio.google.com/billing. For more information, see https://aistudio.google.com/docs/troubleshooting#project-unavailable."
+    },
+    {
+      "id": "official_url_validator",
+      "name": "Official Portal Allowlist Validator",
+      "category": "verification",
+      "description": "Validates scheme reference links against official .gov.in, .nic.in, PFRDA, and JanSamarth domains.",
+      "enabled": true,
+      "adapter_type": "official_url_validator",
+      "instructions": "Built-in backend safety adapter requiring no external API key.",
+      "permissions": [
+        "URL domain verification"
+      ],
+      "error_log": []
+    }
+  ],
+  "comparator_settings": {
+    "max_schemes": 3,
+    "simple_language_default": true,
+    "enabled_sections": {
+      "purpose": true,
+      "eligibility": true,
+      "financial": true,
+      "documents": true,
+      "application": true,
+      "deadlines": true,
+      "compatibility": true,
+      "ai_analysis": true,
+      "voice_explanation": true
+    },
+    "comparison_categories": [
+      "Purpose & Objective",
+      "Target Beneficiaries",
+      "Financial Benefit",
+      "Eligibility Rules",
+      "Required Documents",
+      "Application Mode",
+      "Deadlines & Renewal"
+    ],
+    "recommendation_instructions": "Keep recommendations balanced and neutral. Explain which citizen situation each scheme suits without declaring one universally best.",
+    "compatibility_instructions": "Flag any explicit non-duplication clauses or income/tax exclusions. Clearly mark compatibility as unavailable when official records do not state it.",
+    "updated_at": "2026-12-28T00:00:00.000Z",
+    "updated_by": "system"
+  },
+  "site_settings": {
+    "site_name": "SchemeSaathi",
+    "tagline": "Discover & Apply for Government Schemes",
+    "logo_url": "",
+    "favicon_url": "/favicon.ico",
+    "default_lang": "en",
+    "supported_langs": [
+      "en",
+      "hi",
+      "bn"
+    ],
+    "accent_color": "#1e40af",
+    "contact_email": "support@schemesaathi.local",
+    "contact_phone": "",
+    "social_links": [],
+    "footer_note": "SchemeSaathi — Citizen Guide to Indian Government Schemes",
+    "maintenance_mode": false,
+    "maintenance_message": "SchemeSaathi is undergoing brief scheduled maintenance. Please check back shortly.",
+    "public_visible": true,
+    "homepage_sections": {
+      "hero": true,
+      "dashboard": true,
+      "quick_search": true,
+      "metrics": true,
+      "explore": true,
+      "spotlights": true,
+      "directory": true,
+      "contact": true
+    },
+    "updated_at": "2026-12-28T00:00:00.000Z",
+    "updated_by": "system"
+  },
+  "analytics": {
+    "total_searches": 10,
+    "total_eligibility_checks": 2,
+    "total_checklists": 2,
+    "total_comparisons": 3,
+    "total_ai_queries": 28,
+    "total_errors": 21,
+    "scheme_views": {
+      "pm-kisan": 4,
+      "csss-cus": 2,
+      "pmay-u": 1,
+      "pdos": 1,
+      "pms": 1,
+      "assp": 1,
+      "msy": 1,
+      "svmcms": 1
+    },
+    "category_searches": {
+      "agriculture": 7,
+      "education": 5,
+      "housing": 1,
+      "business": 2
+    },
+    "feature_usage": {
+      "ai_assistant": 28,
+      "explore": 10,
+      "eligibility_checker": 2,
+      "scheme_comparator": 3,
+      "smart_checklist": 2
+    },
+    "language_prefs": {
+      "en": 50,
+      "hi": 4,
+      "bn": 3
+    },
+    "top_questions": [
+      {
+        "query": "What is PM-KISAN benefit amount?",
+        "count": 2,
+        "last_at": "2026-12-29T08:36:56.750Z"
+      },
+      {
+        "query": "Compare PMJJBY and PMSBY insurance schemes.",
+        "count": 2,
+        "last_at": "2026-12-29T20:15:12.898Z"
+      },
+      {
+        "query": "Explain PM-KISAN scheme in simple terms.",
+        "count": 2,
+        "last_at": "2026-12-29T20:21:17.689Z"
+      },
+      {
+        "query": "Which documents do I need for it?",
+        "count": 2,
+        "last_at": "2026-12-29T20:22:31.878Z"
+      },
+      {
+        "query": "hello",
+        "count": 2,
+        "last_at": "2026-12-30T18:21:36.490Z"
+      },
+      {
+        "query": "What is the difference between central and state schemes?",
+        "count": 2,
+        "last_at": "2026-12-30T18:21:36.513Z"
+      },
+      {
+        "query": "पश्चिम बंगाल के 19 वर्षीय कॉलेज छात्र के लिए कौन सी छात्रवृत्ति उपयुक्त हो सकती है?",
+        "count": 2,
+        "last_at": "2026-12-30T18:24:36.264Z"
+      },
+      {
+        "query": "where is the admin portal?",
+        "count": 1,
+        "last_at": "2026-12-28T19:39:09.520Z"
+      },
+      {
+        "query": "Write a python script to sort an array and tell me todays cricket score",
+        "count": 1,
+        "last_at": "2026-12-29T19:10:36.054Z"
+      },
+      {
+        "query": "Which farmer schemes match my profile in Uttar Pradesh?",
+        "count": 1,
+        "last_at": "2026-12-29T19:10:36.941Z"
+      },
+      {
+        "query": "Which farmer schemes fit my Uttar Pradesh profile and what documents do I need?",
+        "count": 1,
+        "last_at": "2026-12-29T19:15:21.293Z"
+      },
+      {
+        "query": "What is the difference between central and state government schemes?",
+        "count": 1,
+        "last_at": "2026-12-29T20:08:46.261Z"
+      },
+      {
+        "query": "What schemes are available for students?",
+        "count": 1,
+        "last_at": "2026-12-29T20:09:19.540Z"
+      },
+      {
+        "query": "I am a student from West Bengal. Suggest suitable scholarships.",
+        "count": 1,
+        "last_at": "2026-12-29T20:12:38.650Z"
+      },
+      {
+        "query": "Explain PM Space Rocket Free Ticket Yojana 2099",
+        "count": 1,
+        "last_at": "2026-12-29T20:16:56.425Z"
+      },
+      {
+        "query": "আমি পশ্চিমবঙ্গের একজন ছাত্র। আমার জন্য উপযুক্ত বৃত্তি বলুন।",
+        "count": 1,
+        "last_at": "2026-12-29T20:16:56.793Z"
+      },
+      {
+        "query": "आय प्रमाणपत्र का उद्देश्य क्या है?",
+        "count": 1,
+        "last_at": "2026-12-29T20:17:38.845Z"
+      },
+      {
+        "query": "सब्सिडी और छात्रवृत्ति में क्या अंतर है?",
+        "count": 1,
+        "last_at": "2026-12-30T18:21:36.996Z"
+      },
+      {
+        "query": "কেন্দ্রীয় ও রাজ্য প্রকল্পের পার্থক্য কী?",
+        "count": 1,
+        "last_at": "2026-12-30T18:21:37.002Z"
+      },
+      {
+        "query": "I am a 19-year-old undergraduate student from West Bengal with family income 2 lakh. Which scholarships might fit me?",
+        "count": 1,
+        "last_at": "2026-12-30T18:21:37.325Z"
+      },
+      {
+        "query": "পশ্চিমবঙ্গের ১৯ বছরের কলেজ ছাত্রের জন্য কোন বৃত্তি পাওয়া যেতে পারে?",
+        "count": 1,
+        "last_at": "2026-12-30T18:22:02.327Z"
+      }
+    ],
+    "recent_errors": [
+      {
+        "id": "err_fc9ddfc104ef2d5f",
+        "source": "chat",
+        "message": "Gemini request timed out after 12s [chat] on gemini-4-hydrogen.",
+        "at": "2026-12-30T18:24:48.286Z"
+      },
+      {
+        "id": "err_b5db596fc3f86c42",
+        "source": "translate_batch",
+        "message": "Gemini request timed out after 12s [translate_card_batch] on gemini-4-hydrogen.",
+        "at": "2026-12-30T18:22:44.669Z"
+      },
+      {
+        "id": "err_7fc783835fa6c17b",
+        "source": "rejection_diagnose",
+        "message": "Gemini request timed out after 10s [diagnose_rejection] on gemini-4-hydrogen.",
+        "at": "2026-12-30T18:22:22.476Z"
+      },
+      {
+        "id": "err_f34122b6a1b0921e",
+        "source": "chat",
+        "message": "Gemini request timed out after 12s [chat] on gemini-4-hydrogen.",
+        "at": "2026-12-30T18:22:01.862Z"
+      },
+      {
+        "id": "err_9a8ac3da9d7d1f08",
+        "source": "chat",
+        "message": "Gemini request timed out after 12s [chat] on gemini-4-hydrogen.",
+        "at": "2026-12-30T18:21:49.345Z"
+      },
+      {
+        "id": "err_39e93c9be6bc7691",
+        "source": "document_ocr",
+        "message": "Gemini HTTP 400 (BadRequestError) on gemini-4-hydrogen [document_ocr]: Unable to process input: the file or media data is empty, corrupted, or malformed.",
+        "at": "2026-12-29T19:17:46.983Z"
+      },
+      {
+        "id": "err_30d07483a9a7b8c9",
+        "source": "smart_checklist_ai",
+        "message": "Gemini HTTP 403 (PermissionDeniedError) on gemini-4-hydrogen [smart_checklist_ai]: The Gemini API free tier is not available for this project. To use the Gemini API, please set up billing to upgrade to the paid tier at https://aistudio.google.com/billing. For more information, see https://aistudio.g",
+        "at": "2026-12-29T08:36:56.997Z"
+      },
+      {
+        "id": "err_aebb4539a4cc0afa",
+        "source": "chat",
+        "message": "Gemini HTTP 403 (PermissionDeniedError) on gemini-4-hydrogen [chat]: The Gemini API free tier is not available for this project. To use the Gemini API, please set up billing to upgrade to the paid tier at https://aistudio.google.com/billing. For more information, see https://aistudio.google.com/docs",
+        "at": "2026-12-29T08:36:56.882Z"
+      },
+      {
+        "id": "err_105c77c736adc2ae",
+        "source": "tts",
+        "message": "Gemini HTTP 403 (PermissionDeniedError) on gemini-3.8-flash-lite-tts [tts]: The Gemini API free tier is not available for this project. To use the Gemini API, please set up billing to upgrade to the paid tier at https://aistudio.google.com/billing. For more information, see https://aistudio.google.c",
+        "at": "2026-12-29T08:36:45.734Z"
+      },
+      {
+        "id": "err_4fbbb0ccaca281a7",
+        "source": "chat",
+        "message": "Gemini HTTP 403 (PermissionDeniedError) on gemini-4-hydrogen [chat]: The Gemini API free tier is not available for this project. To use the Gemini API, please set up billing to upgrade to the paid tier at https://aistudio.google.com/billing. For more information, see https://aistudio.google.com/docs",
+        "at": "2026-12-29T08:36:45.348Z"
+      },
+      {
+        "id": "err_08e5ab09ce38cea4",
+        "source": "comparator_voice_script",
+        "message": "Gemini HTTP 403 (PermissionDeniedError) on gemini-4-hydrogen [comparator_voice_script]: The Gemini API free tier is not available for this project. To use the Gemini API, please set up billing to upgrade to the paid tier at https://aistudio.google.com/billing. For more information, see https://aistu",
+        "at": "2026-12-29T08:36:45.137Z"
+      },
+      {
+        "id": "err_a46e554858c2133f",
+        "source": "comparator_qa",
+        "message": "Gemini HTTP 403 (PermissionDeniedError) on gemini-4-hydrogen [comparator_qa]: The Gemini API free tier is not available for this project. To use the Gemini API, please set up billing to upgrade to the paid tier at https://aistudio.google.com/billing. For more information, see https://aistudio.google",
+        "at": "2026-12-29T08:36:45.016Z"
+      },
+      {
+        "id": "err_4fa310e36f753c5a",
+        "source": "comparator_analysis",
+        "message": "Gemini HTTP 403 (PermissionDeniedError) on gemini-4-hydrogen [comparator_analysis]: The Gemini API free tier is not available for this project. To use the Gemini API, please set up billing to upgrade to the paid tier at https://aistudio.google.com/billing. For more information, see https://aistudio.",
+        "at": "2026-12-29T08:36:44.833Z"
+      },
+      {
+        "id": "err_ac04c271e6933334",
+        "source": "transcribe",
+        "message": "Gemini HTTP 403 (PermissionDeniedError) on gemini-3.5-transcribe [transcribe]: The Gemini API free tier is not available for this project. To use the Gemini API, please set up billing to upgrade to the paid tier at https://aistudio.google.com/billing. For more information, see https://aistudio.googl",
+        "at": "2026-12-29T08:36:44.655Z"
+      },
+      {
+        "id": "err_eb00f5ff4a87816d",
+        "source": "tts",
+        "message": "Gemini HTTP 403 (PermissionDeniedError) on gemini-3.8-flash-lite-tts [tts]: The Gemini API free tier is not available for this project. To use the Gemini API, please set up billing to upgrade to the paid tier at https://aistudio.google.com/billing. For more information, see https://aistudio.google.c",
+        "at": "2026-12-29T08:36:44.481Z"
+      },
+      {
+        "id": "err_e286b5254177bfa4",
+        "source": "translate_text",
+        "message": "Gemini HTTP 403 (PermissionDeniedError) on gemini-4-hydrogen [translate_text]: The Gemini API free tier is not available for this project. To use the Gemini API, please set up billing to upgrade to the paid tier at https://aistudio.google.com/billing. For more information, see https://aistudio.googl",
+        "at": "2026-12-29T08:36:44.362Z"
+      },
+      {
+        "id": "err_8f7198be58dd90f2",
+        "source": "translate_batch",
+        "message": "Gemini HTTP 403 (PermissionDeniedError) on gemini-4-hydrogen [translate_batch]: The Gemini API free tier is not available for this project. To use the Gemini API, please set up billing to upgrade to the paid tier at https://aistudio.google.com/billing. For more information, see https://aistudio.goog",
+        "at": "2026-12-29T08:36:44.257Z"
+      },
+      {
+        "id": "err_99f0dcb2f06921bc",
+        "source": "translate_scheme",
+        "message": "Gemini HTTP 403 (PermissionDeniedError) on gemini-4-hydrogen [translate_scheme]: The Gemini API free tier is not available for this project. To use the Gemini API, please set up billing to upgrade to the paid tier at https://aistudio.google.com/billing. For more information, see https://aistudio.goo",
+        "at": "2026-12-29T08:36:44.149Z"
+      },
+      {
+        "id": "err_5f4b3c23011a413a",
+        "source": "rejection_diagnose",
+        "message": "Gemini HTTP 403 (PermissionDeniedError) on gemini-4-hydrogen [rejection_diagnose]: The Gemini API free tier is not available for this project. To use the Gemini API, please set up billing to upgrade to the paid tier at https://aistudio.google.com/billing. For more information, see https://aistudio.g",
+        "at": "2026-12-29T08:36:43.941Z"
+      },
+      {
+        "id": "err_b469b22ffbc2e53a",
+        "source": "document_ocr",
+        "message": "Gemini HTTP 403 (PermissionDeniedError) on gemini-4-hydrogen [document_ocr]: The Gemini API free tier is not available for this project. To use the Gemini API, please set up billing to upgrade to the paid tier at https://aistudio.google.com/billing. For more information, see https://aistudio.google.",
+        "at": "2026-12-29T08:36:43.667Z"
+      },
+      {
+        "id": "err_86b39c2db021315a",
+        "source": "chat",
+        "message": "Gemini HTTP 403 (PermissionDeniedError) on gemini-4-hydrogen [chat]: The Gemini API free tier is not available for this project. To use the Gemini API, please set up billing to upgrade to the paid tier at https://aistudio.google.com/billing. For more information, see https://aistudio.google.com/docs",
+        "at": "2026-12-29T08:36:43.536Z"
+      }
+    ],
+    "missing_documents": {
+      "aadhaar": 2,
+      "bank_passbook": 1,
+      "income_cert": 1,
+      "email_contact": 1,
+      "caste_cert": 1,
+      "disability_cert": 1
+    },
+    "eligibility_friction": {},
+    "application_difficulties": {},
+    "regional_activity": {
+      "uttar_pradesh": 6,
+      "west_bengal": 2,
+      "karnataka": 1,
+      "madhya_pradesh": 2,
+      "tripura": 1
+    }
+  },
+  "backups": [],
+  "admin_claimed": true
+}

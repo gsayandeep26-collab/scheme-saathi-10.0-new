@@ -1,0 +1,6 @@
+{
+  "name": "SchemeSaathi",
+  "description": "AI-powered civic guide helping citizens discover Indian government schemes, verify eligibility, manage encrypted documents, diagnose rejections, and apply with confidence.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

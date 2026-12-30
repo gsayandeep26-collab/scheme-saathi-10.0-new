@@ -1,0 +1,187 @@
+{
+  "users": [
+    {
+      "id": "usr_c218293aaae4c56f",
+      "email": "cse26032@iiitkalyani.ac.in",
+      "name": "snigdh",
+      "password_hash": "7e68525e0405cda342b618942d90b214:21ab1fbba01cbd222e025eaa89702c4b0a1c87c967193c704def53422ea9e35a0172c5010ad14751d9fc848f89461cc52b82d584d6ee0ff21599558f99441068",
+      "role": "user",
+      "settings": {
+        "lang": "en",
+        "high_contrast": false,
+        "read_aloud": false
+      },
+      "created_at": "2026-12-28T14:07:34.246Z"
+    }
+  ],
+  "sessions": [
+    {
+      "token": "771968d80f1911f06b7cd8b1b0df124a0364af083428c7a2e8634ce91bb75edb",
+      "user_id": "usr_c218293aaae4c56f",
+      "csrf": "3168c4a2919d2d867e28a773cb9a5e5065d479def7d682a4",
+      "created_at": "2026-12-28T14:07:34.247Z",
+      "expires_at": "2027-01-04T14:07:34.247Z"
+    }
+  ],
+  "schemes": [],
+  "categories": [
+    {
+      "id": "agriculture",
+      "name": {
+        "en": "Agriculture",
+        "hi": "कृषि और किसान",
+        "bn": "কৃষি ও কৃষক"
+      },
+      "description": "Income support and protections for landholding farmers."
+    },
+    {
+      "id": "health",
+      "name": {
+        "en": "Health",
+        "hi": "स्वास्थ्य और बीमा",
+        "bn": "স্বাস্থ্য ও বীমা"
+      },
+      "description": "Cashless hospitalisation and family healthcare coverage."
+    },
+    {
+      "id": "housing",
+      "name": {
+        "en": "Housing",
+        "hi": "आवास",
+        "bn": "আবাসন"
+      },
+      "description": "Financial assistance for building permanent homes."
+    },
+    {
+      "id": "business",
+      "name": {
+        "en": "Business & Loans",
+        "hi": "व्यापार और ऋण",
+        "bn": "ব্যবসা ও ঋণ"
+      },
+      "description": "Collateral-free credit for micro-enterprises and artisans."
+    },
+    {
+      "id": "pension",
+      "name": {
+        "en": "Pension",
+        "hi": "पेंशन और सुरक्षा",
+        "bn": "পেনশন ও সুরক্ষা"
+      },
+      "description": "Guaranteed monthly old-age pension schemes."
+    },
+    {
+      "id": "education",
+      "name": {
+        "en": "Girl Child & Savings",
+        "hi": "बालिका शिक्षा व बचत",
+        "bn": "কন্যা সন্তান ও সঞ্চয়"
+      },
+      "description": "Long-term tax-free savings for higher education and future needs."
+    },
+    {
+      "id": "energy",
+      "name": {
+        "en": "Clean Energy",
+        "hi": "स्वच्छ ईंधन",
+        "bn": "পরিচ্ছন্ন জ্বালানি"
+      },
+      "description": "Subsidised clean cooking gas connections for households."
+    },
+    {
+      "id": "social_welfare",
+      "name": {
+        "en": "Social Welfare",
+        "hi": "सामाजिक कल्याण",
+        "bn": "সামাজিক কল্যাণ"
+      },
+      "description": "State and central welfare, employment, disability, and community support programs."
+    }
+  ],
+  "profiles": {
+    "usr_c218293aaae4c56f": {
+      "owns_cultivable_land": false,
+      "has_pucca_house": true,
+      "has_girl_child_under_10": false,
+      "has_lpg_connection": false,
+      "income_tax_payer": false,
+      "has_bank_account": false
+    }
+  },
+  "saved": {},
+  "recently_viewed": {
+    "usr_47f1aa14cac50d2e": [
+      {
+        "slug": "pm-kisan",
+        "viewed_at": "2026-12-28T14:18:12.406Z"
+      }
+    ]
+  },
+  "checklists": {},
+  "documents": [],
+  "reminders": [],
+  "chat_history": [],
+  "reviews": [],
+  "reports": [],
+  "knowledge": [
+    {
+      "id": "kb-dbt-seeding",
+      "topic": "Direct Benefit Transfer (DBT) Aadhaar Seeding",
+      "content": "Linking Aadhaar to a bank account for KYC is separate from NPCI Aadhaar seeding for DBT. If a government instalment fails, ask the bank branch for an 'NPCI Aadhaar Mapper / DBT Consent' form.",
+      "source_url": "https://pmkisan.gov.in",
+      "updated_at": "2026-12-28T00:00:00.000Z"
+    },
+    {
+      "id": "kb-csc-fees",
+      "topic": "Common Service Centre (CSC) & Official Portals",
+      "content": "Only submit applications through official .gov.in, .nic.in, or PFRDA portals, or verified Common Service Centres. Keep your application reference slip and receipt.",
+      "source_url": "https://www.pfrda.org.in",
+      "updated_at": "2026-12-28T00:00:00.000Z"
+    }
+  ],
+  "audit_log": [
+    {
+      "id": "aud_2ca309d106a5e7b0",
+      "actor_id": "usr_0f0362327d72ee35",
+      "actor_email": "rag_verify_tmp2@example.com",
+      "action": "account.register",
+      "target": "rag_verify_tmp2@example.com",
+      "created_at": "2026-12-28T14:44:53.892Z"
+    },
+    {
+      "id": "aud_716a80d0387605ac",
+      "actor_id": "usr_c769e5c3ebb99729",
+      "actor_email": "rag_verify_tmp@example.com",
+      "action": "account.register",
+      "target": "rag_verify_tmp@example.com",
+      "created_at": "2026-12-28T14:44:08.476Z"
+    },
+    {
+      "id": "aud_b7790516f99a4f9a",
+      "actor_id": "usr_090a91075b8e6d75",
+      "actor_email": "nokey_1798468380133@example.com",
+      "action": "account.register",
+      "target": "nokey_1798468380133@example.com",
+      "created_at": "2026-12-28T14:33:00.354Z"
+    },
+    {
+      "id": "aud_f18c757183311c80",
+      "actor_id": "usr_47f1aa14cac50d2e",
+      "actor_email": "e2e_1798467490932@example.com",
+      "action": "account.register",
+      "target": "e2e_1798467490932@example.com",
+      "created_at": "2026-12-28T14:18:11.156Z"
+    },
+    {
+      "id": "aud_c69a0c1e03739d9f",
+      "actor_id": "usr_c218293aaae4c56f",
+      "actor_email": "cse26032@iiitkalyani.ac.in",
+      "action": "account.register",
+      "target": "cse26032@iiitkalyani.ac.in",
+      "created_at": "2026-12-28T14:07:34.247Z"
+    }
+  ],
+  "contact_messages": [],
+  "intro_media": null,
+  "admin_claimed": false
+}

@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>SchemeSaathi — Discover &amp; Apply for Government Schemes</title>
+    <meta name="description" content="AI-powered civic guide helping citizens discover Indian government schemes, verify eligibility, manage encrypted documents, diagnose rejections, and apply with confidence." />
+    <meta property="og:title" content="SchemeSaathi — Discover &amp; Apply for Government Schemes" />
+    <meta property="og:description" content="AI-powered civic guide helping citizens discover Indian government schemes, verify eligibility, manage encrypted documents, diagnose rejections, and apply with confidence." />
+    <meta property="og:type" content="website" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Noto+Sans+Bengali:wght@400;500;600;700&family=Noto+Sans+Devanagari:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@500;600;700&family=Public+Sans:wght@400;500;600&display=swap"
+      rel="stylesheet"
+    />
+    <script>
+      (function () {
+        try {
+          var saved = localStorage.getItem('schemesaathi-theme');
+          var theme = saved === 'dark' || saved === 'light'
+            ? saved
+            : (window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light');
+          if (theme === 'dark') {
+            document.documentElement.classList.add('dark');
+          } else {
+            document.documentElement.classList.remove('dark');
+          }
+          document.documentElement.style.colorScheme = theme;
+          var savedLang = localStorage.getItem('schemesaathi-lang');
+          if (savedLang === 'en' || savedLang === 'hi' || savedLang === 'bn') {
+            document.documentElement.lang = savedLang;
+            document.documentElement.dataset.lang = savedLang;
+          }
+        } catch (e) {}
+      })();
+    </script>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
+

@@ -1,0 +1,2385 @@
+# SCHEMESAATHI — PHASE 2
+# COMPREHENSIVE HIGH-PRIORITY BUG REPAIR,
+# DEEP TECHNICAL RESEARCH, PERFORMANCE OPTIMIZATION,
+# MULTILINGUAL RELIABILITY AND DATA ACCURACY
+
+You are working inside my EXISTING application, SchemeSaathi,
+an AI-powered government scheme discovery, eligibility,
+comparison and application preparation platform for Indian
+citizens.
+
+Act as a coordinated engineering team consisting of:
+
+- Principal Software Architect
+- Senior React and TypeScript Developer
+- Senior Backend Engineer
+- Google Gemini API Integration Specialist
+- AI Performance Optimization Engineer
+- Multilingual NLP Engineer
+- Government Scheme Research Specialist
+- Data Quality and Validation Engineer
+- Accessibility Specialist
+- Senior QA and Regression Testing Engineer
+
+Your objective is to deeply investigate, reproduce, research,
+diagnose, repair and validate all eight high-priority bugs
+identified in this document.
+
+You must make actual working changes to my existing project.
+
+Do not stop after providing suggestions, an explanation,
+pseudocode, a proposed architecture or an implementation plan.
+
+Investigate the existing code, identify the actual root
+causes, implement targeted repairs, execute available tests
+and provide an honest completion report.
+
+==========================================================
+SECTION 1 — NON-NEGOTIABLE PROJECT PRESERVATION RULES
+==========================================================
+
+This project has already undergone significant development.
+
+A previous automated modification unintentionally damaged
+working features. Prevent this from happening again.
+
+Follow these requirements throughout the entire task:
+
+1. Do not recreate the application from scratch.
+
+2. Do not redesign the existing homepage, navigation,
+   branding, colour palette, typography or visual identity.
+
+3. Preserve the current React and TypeScript architecture.
+
+4. Preserve the existing backend and API architecture unless
+   a specific targeted modification is necessary.
+
+5. Do not replace or delete the original schemes.json file.
+
+6. Do not remove existing government scheme records.
+
+7. Do not remove working features to simplify implementation.
+
+8. Preserve previous P0 bug fixes after checking that they
+   are actually present.
+
+9. Do not introduce fake responses, fabricated government
+   information or artificial performance improvements.
+
+10. Do not replace real AI functionality with hardcoded
+    responses merely to make demonstrations look successful.
+
+11. Preserve English, Hindi and Bengali functionality.
+
+12. Preserve existing user accounts, saved schemes,
+    checklist progress, documents and preferences.
+
+13. Do not overwrite unrelated administrative settings.
+
+14. Do not expose API keys, credentials, private documents,
+    authentication tokens or personal information.
+
+15. Never move private Gemini API keys into frontend code.
+
+16. Do not introduce paid services or additional paid APIs
+    without explicit authorization.
+
+17. Do not disable TypeScript checking, remove validation,
+    suppress errors or hide failures.
+
+18. Maintain compatibility with existing API consumers.
+
+19. Avoid modifying unrelated files.
+
+20. Do not automatically deploy or publish the application.
+
+21. Do not introduce unnecessary external dependencies.
+
+22. Preserve existing user modifications.
+
+23. If a repair introduces a regression, repair that
+    regression before moving to the next phase.
+
+24. Never claim that a feature is working without testing
+    it or clearly stating the limits of verification.
+
+25. Do not automatically revert the entire project when
+    one targeted modification fails.
+
+Implement changes progressively in small, independently
+testable phases.
+
+==========================================================
+SECTION 2 — COMPLETE ARCHITECTURE INVESTIGATION
+==========================================================
+
+Before making modifications, inspect the complete project
+structure and understand the current implementation.
+
+Investigate the following files wherever they exist:
+
+BACKEND
+
+- server.ts
+- server/gemini.ts
+- server/localFallback.ts
+- server/assistantIntent.ts
+- server/chatGuardrails.ts
+- server/schemeLoader.ts
+- server/schemeTranslations.ts
+- server/eligibility.ts
+- server/comparator.ts
+- server/smartChecklist.ts
+- server/trustSystem.ts
+- server/types.ts
+- server/store.ts
+
+FRONTEND
+
+- src/App.tsx
+- src/api.ts
+- src/audio.ts
+- src/i18n.ts
+- src/types.ts
+- src/components/ChatView.tsx
+- src/components/DiscoverView.tsx
+- src/components/QuickSearchWizard.tsx
+- src/components/ProfileView.tsx
+- src/components/VaultView.tsx
+- src/components/SmartChecklistView.tsx
+- src/components/SmartComparatorView.tsx
+- src/components/SchemeDetailModal.tsx
+- src/components/ExploreListingView.tsx
+- src/components/comparator/CompatibilityCheckerPanel.tsx
+- src/components/comparator/CompareAiQaDrawer.tsx
+- src/components/comparator/ListenToComparisonPlayer.tsx
+- src/context/LanguageContext.tsx
+- src/hooks/useSchemeCardTranslations.ts
+- src/utils/checklistPdf.ts
+- src/utils/comparatorPdf.ts
+- src/utils/urls.ts
+
+DATA AND CONFIGURATION
+
+- schemes.json
+- data/scheme_translations.json
+- src/translations/en.json
+- src/translations/hi.json
+- src/translations/bn.json
+- src/data/indianDistricts.ts
+- scripts/translate-schemes.ts
+- package.json
+- tsconfig.json
+- vite.config.ts
+
+Inspect other related files discovered through imports and
+function calls.
+
+Trace the complete operation of the following systems:
+
+1. AI Assistant
+2. Rejection Helper
+3. Translation API
+4. Language switching
+5. Scheme information translation
+6. Speech and read-aloud
+7. Benefit amount extraction
+8. District-based recommendation
+9. Government portal redirection
+10. Scheme compatibility analysis
+11. API request timeouts
+12. Caching and fallback mechanisms
+
+Identify the actual source of each reported problem.
+
+Do not assume that the previously inspected repository and
+the currently deployed application are identical.
+
+Compare versions where possible.
+
+Establish a baseline before modifying the code.
+
+==========================================================
+SECTION 3 — DEEP TECHNICAL RESEARCH
+==========================================================
+
+When internet access and research tools are available,
+consult current authoritative documentation before making
+important integration changes.
+
+Research the following topics using official documentation:
+
+- Google Gemini API
+- Google Gen AI JavaScript/TypeScript SDK
+- Supported Gemini models
+- Streaming responses
+- Structured JSON responses
+- Model-dependent thinking configuration
+- Request cancellation
+- Timeout handling
+- Rate limits and quotas
+- API error handling
+- Retry recommendations
+- Context caching where supported
+- Token usage optimization
+- Translation quality
+- Browser speech synthesis
+- React asynchronous request management
+- JavaScript internationalization
+- Indian currency formatting
+- TypeScript type safety
+
+Prioritize official sources including:
+
+https://ai.google.dev/gemini-api/docs
+
+https://googleapis.github.io/js-genai/
+
+https://react.dev/
+
+https://developer.mozilla.org/
+
+https://www.typescriptlang.org/
+
+For government scheme information, prioritize:
+
+https://www.myscheme.gov.in/
+
+https://scholarships.gov.in/
+
+https://www.education.gov.in/
+
+https://svmcm.wb.gov.in/
+
+And the relevant administering government department's
+official portal or current programme guidelines.
+
+Research requirements:
+
+- Check compatibility with installed package versions.
+- Verify that proposed SDK methods actually exist.
+- Do not invent Gemini API parameters.
+- Do not assume that every model supports every feature.
+- Do not introduce deprecated integrations.
+- Do not change models blindly.
+- Do not assume that a particular model or API is free.
+- Do not assume that all external services are available.
+- Do not fabricate research findings or citations.
+
+If internet research is unavailable, continue with local
+code investigation and testing.
+
+Clearly identify which external facts remain unverified.
+
+Do not claim research was performed when it was not.
+
+==========================================================
+SECTION 4 — BUG-09: EXTREMELY SLOW AI ASSISTANT
+==========================================================
+
+PRIORITY: VERY HIGH
+
+OBSERVED PROBLEM
+
+During a previous live test, the AI Assistant took
+approximately 254.56 seconds, or 4 minutes 15 seconds,
+to answer a scholarship comparison question.
+
+The final answer was useful, but the response delay was
+unacceptable for a citizen-facing application or hackathon
+demonstration.
+
+The previously inspected frontend contained a 180-second
+timeout configuration, while the live request appeared to
+take significantly longer.
+
+Investigate this discrepancy rather than simply increasing
+the timeout.
+
+PRIMARY OBJECTIVE
+
+Make the assistant responsive, efficient, reliable and
+capable of handling common questions without unnecessary
+waiting.
+
+Do not sacrifice factual accuracy for speed.
+
+----------------------------------------------------------
+4.1 ROOT CAUSE INVESTIGATION
+----------------------------------------------------------
+
+Trace the entire /api/chat request lifecycle.
+
+Measure the time spent in:
+
+- Frontend submission
+- Request initialization
+- Network communication
+- Server request handling
+- Authentication and session lookup
+- Profile retrieval
+- Intent classification
+- Scheme search
+- Scheme ranking
+- Eligibility evaluation
+- Knowledge retrieval
+- Prompt construction
+- Gemini API initialization
+- Gemini inference
+- Internal retries
+- Response parsing
+- Structured output validation
+- Database writes
+- Frontend rendering
+
+Investigate:
+
+- Excessive prompt sizes
+- Excessive conversation history
+- Sending entire scheme records unnecessarily
+- Accidental transmission of the complete catalogue
+- Excessive output token limits
+- Unnecessary reasoning configuration
+- Multiple sequential Gemini calls
+- Duplicate fetch requests
+- Repeated model initialization
+- Repeated parsing of schemes.json
+- Repeated database loading
+- Blocking filesystem operations
+- Unnecessary translation calls
+- Slow fallback activation
+- Retry storms
+- SDK default retries
+- API quota exhaustion
+- Cold-start delays
+- React state loops
+- Requests that continue after cancellation
+- Incorrectly configured AbortController behaviour
+- Deployment version differences
+- Network or upstream provider delays
+
+Collect actual measurements.
+
+Do not guess which operation is responsible.
+
+----------------------------------------------------------
+4.2 INTELLIGENT REQUEST ROUTING
+----------------------------------------------------------
+
+Implement efficient intent-based processing.
+
+Examples of requests that may be answered using existing
+local programme data and deterministic logic:
+
+- Greetings
+- Basic navigation questions
+- Scheme name lookup
+- Scheme document list
+- Official source link lookup
+- Known scheme benefit information
+- Basic eligibility conditions
+- Application procedure retrieval
+- Existing checklist information
+- Scheme category lookup
+
+Examples where Gemini may add value:
+
+- Complex natural language interpretation
+- Simplifying government terminology
+- Explaining multiple eligibility conditions
+- Personalized explanations
+- Understanding ambiguous questions
+- Comparing complicated circumstances
+- Explaining rejection notices
+- Translating complex programme information
+
+Use the existing local catalogue intelligently.
+
+Do not invoke Gemini unnecessarily for every operation.
+
+Do not remove the AI Assistant or reduce it to a fixed
+FAQ chatbot.
+
+Retain natural conversations, follow-up questions and
+contextual responses.
+
+----------------------------------------------------------
+4.3 CONTEXT AND TOKEN OPTIMIZATION
+----------------------------------------------------------
+
+Inspect the current retrieval and prompt construction logic.
+
+Ensure that the assistant:
+
+- Searches the complete catalogue locally.
+- Selects only relevant records.
+- Includes only fields necessary to answer the question.
+- Avoids duplicate scheme information.
+- Avoids unnecessary HTML and formatting.
+- Preserves important exclusions and eligibility rules.
+- Preserves source references.
+- Limits conversation history sensibly.
+- Retains relevant context from previous turns.
+- Avoids repeatedly transmitting identical instructions
+  and data where supported mechanisms permit optimization.
+
+For example, when the user asks about necessary documents,
+prioritize document requirements, conditional requirements
+and source information.
+
+Do not include unnecessary lengthy benefit descriptions
+or unrelated scheme application procedures.
+
+For comparison questions, retrieve the correct named
+schemes and preserve the relevant rule excerpts.
+
+Do not achieve token savings by removing essential
+eligibility restrictions.
+
+----------------------------------------------------------
+4.4 STREAMING AND RESPONSIVE USER EXPERIENCE
+----------------------------------------------------------
+
+Where compatible with the current SDK and architecture,
+implement genuine streaming or progressive rendering.
+
+The citizen should receive useful feedback quickly.
+
+Possible progressive stages:
+
+- Searching relevant schemes
+- Checking available eligibility rules
+- Identifying official sources
+- Preparing a simple explanation
+
+Only display a processing stage when the corresponding
+operation is genuinely happening.
+
+Do not simulate progress.
+
+Where possible, display validated scheme records and source
+links before waiting for a complete generated explanation.
+
+Do not render incomplete or unvalidated eligibility answers
+as confirmed facts.
+
+If the response uses structured JSON, do not expose partially
+generated JSON to the user.
+
+Implement safe parsing and rendering.
+
+Provide:
+
+- Cancel response
+- Retry request
+- Clear error message
+- Protection against accidental duplicate submissions
+- Correct restoration of input state after a failure
+
+Prevent an older response from replacing the result of a
+newer question.
+
+----------------------------------------------------------
+4.5 TIMEOUTS, RETRIES AND FALLBACK
+----------------------------------------------------------
+
+Implement bounded request handling.
+
+Use reasonable latency objectives for ordinary text requests:
+
+- Immediate interface feedback.
+- Local answers within approximately 1–2 seconds where
+  technically achievable.
+- Useful initial AI response within approximately 3–8 seconds
+  under normal conditions.
+- Prefer completion within 15 seconds for ordinary questions.
+- Provide a useful fallback within approximately 15–25
+  seconds when the AI provider is unavailable or slow.
+
+These are engineering targets, not guaranteed results.
+
+Use measurements to choose appropriate deadlines.
+
+Do not simply configure a longer timeout.
+
+Implement consistent frontend and backend timeout handling.
+
+Where supported, cancel unnecessary upstream work.
+
+Inspect SDK retry settings and avoid layered retries that
+multiply delays.
+
+Handle:
+
+- HTTP 400
+- HTTP 401
+- HTTP 403
+- HTTP 429
+- HTTP 500
+- HTTP 502
+- HTTP 503
+- HTTP 504
+- Network interruption
+- Invalid model configuration
+- Empty AI response
+- Invalid JSON
+- Request cancellation
+- Provider timeout
+
+Retry only appropriate transient failures.
+
+Respect available retry guidance and Retry-After headers.
+
+Avoid retrying invalid API keys, invalid models, invalid
+requests or permanent authorization failures.
+
+Do not repeatedly consume API quota when the provider is
+unavailable.
+
+If Gemini fails, use existing validated local records to
+provide useful guidance.
+
+Clearly communicate when the answer comes from catalogue
+records and when the requested AI explanation is unavailable.
+
+Do not invent missing information during fallback.
+
+----------------------------------------------------------
+4.6 PERFORMANCE TESTING
+----------------------------------------------------------
+
+Test realistic questions including:
+
+1. Hello.
+
+2. What documents are needed for the Swami Vivekananda
+   Merit-cum-Means Scholarship?
+
+3. I am a student from West Bengal. Which scholarships
+   might be relevant to me?
+
+4. Can I apply for both SVMCM and the Central Sector
+   Scholarship? Can I receive both awards?
+
+5. What is the official source of PM-KISAN?
+
+6. I am a farmer. Which schemes should I explore?
+
+7. A Bengali scholarship question.
+
+8. A Hindi government scheme question.
+
+9. An ambiguous follow-up question.
+
+10. A question with insufficient scheme information.
+
+Test local functions and mocked provider failures extensively.
+
+Use a limited number of real AI requests to avoid unnecessary
+quota consumption.
+
+Record:
+
+- Time to initial feedback
+- Time to first useful content
+- Total response time
+- Provider request count
+- Retry count
+- Input and output tokens where available
+- Fallback behaviour
+- Response accuracy
+- Source accuracy
+
+Report actual sample sizes.
+
+Do not claim a percentage improvement without comparable
+before-and-after measurements.
+
+==========================================================
+SECTION 5 — BUG-10: SLOW REJECTION HELPER
+==========================================================
+
+OBSERVED PROBLEM
+
+A simple text-based rejection notice took approximately
+53 seconds to receive a diagnosis.
+
+Example input:
+
+"Your scholarship application is on hold. Please resubmit
+a legible income certificate."
+
+This straightforward issue should not require an unnecessarily
+long AI processing pipeline.
+
+REQUIRED INVESTIGATION
+
+Inspect:
+
+- /api/rejection/extract
+- /api/rejection/diagnose
+- Document text extraction
+- OCR processing
+- Scheme candidate retrieval
+- Rejection classification
+- Gemini diagnosis
+- Local fallback diagnosis
+- Appeal draft generation
+- Frontend loading behaviour
+- Unnecessary repeated API requests
+
+REQUIRED FIX
+
+Separate the following responsibilities:
+
+1. Extracting text from uploaded documents.
+2. Understanding the reason for rejection.
+3. Identifying the relevant scheme.
+4. Suggesting corrective actions.
+5. Preparing an appeal draft.
+6. Providing a confirmed source link.
+
+When the user has pasted text directly:
+
+- Do not perform OCR.
+- Do not invoke unnecessary document processing.
+- Do not upload or retransmit documents.
+- Avoid multiple Gemini calls for the same information.
+
+Create a reliable local classification layer for common
+clearly identifiable situations:
+
+- Unclear document
+- Missing document
+- Expired certificate
+- Income certificate issue
+- Bank verification pending
+- Aadhaar verification problem
+- Name mismatch
+- Incorrect account details
+- Application incomplete
+- Institution verification pending
+- Duplicate application
+- Eligibility clarification required
+
+Use local rules only where wording provides sufficient
+evidence.
+
+For ambiguous or complicated cases, use AI assistance.
+
+Display the identified issue and safe initial guidance as
+soon as available.
+
+Generate an expanded explanation and appeal draft separately
+when beneficial.
+
+Never treat a general notice as proof of a particular scheme.
+
+Preserve all previous protections against incorrect scheme
+identification.
+
+Performance objectives:
+
+- Simple pasted text should provide useful preliminary
+  guidance within approximately 1–3 seconds.
+- AI-assisted analysis should have a bounded waiting period.
+- Large document processing should show genuine progress
+  and allow cancellation.
+
+Do not guarantee successful appeal outcomes.
+
+Do not invent a government officer, department, application
+ID or appeal deadline.
+
+Do not automatically submit anything.
+
+Test local classification, provider failure, missing scheme
+identity, invalid documents and multilingual notices.
+
+==========================================================
+SECTION 6 — BUG-11: TRANSLATION API HTTP 502 FAILURES
+==========================================================
+
+OBSERVED PROBLEM
+
+Two translation requests returned HTTP 502 errors during
+a previous live walkthrough.
+
+Investigate the actual /api/schemes/translate-batch endpoint
+and all related translation services.
+
+ROOT CAUSE INVESTIGATION
+
+Check for:
+
+- Oversized translation batches
+- Excessive token usage
+- Unsupported model configurations
+- Invalid structured output
+- Incorrect response schema
+- Gemini API failures
+- Quota exhaustion
+- Upstream timeout
+- Failed JSON parsing
+- Invalid character encoding
+- Excessively large scheme descriptions
+- Missing language parameters
+- Empty translation input
+- Concurrent duplicate translation requests
+- Cache corruption
+- Failed filesystem writes
+- Outdated cached translations
+- Incorrect frontend retry behaviour
+- Repeated translation loops
+
+Do not assume every HTTP 502 error has the same cause.
+
+Implement internal diagnostic categories while keeping
+private server details out of public error messages.
+
+TRANSLATION ARCHITECTURE
+
+Use a layered translation strategy:
+
+LAYER 1 — STATIC INTERFACE TRANSLATION
+
+All fixed interface labels should come from existing
+local translation resources.
+
+They must not require an AI API request.
+
+LAYER 2 — EXISTING REVIEWED TRANSLATIONS
+
+Use stored translations when available, current and suitable.
+
+LAYER 3 — CACHED DYNAMIC TRANSLATIONS
+
+Retrieve previously generated translations for the same
+scheme, language and source version.
+
+LAYER 4 — ON-DEMAND TRANSLATION
+
+Translate missing dynamic scheme content only when needed.
+
+LAYER 5 — HONEST FALLBACK
+
+If translation is unavailable, preserve access to the
+original content and explain the limitation in the user's
+selected language.
+
+BATCH PROCESSING
+
+Implement:
+
+- Bounded batch sizes
+- Input size limits based on actual content
+- Sensible concurrency limits
+- Deduplication of identical in-flight requests
+- Per-item response validation
+- Partial success handling
+- Controlled retries
+- Cancellation of obsolete requests
+- Appropriate timeout handling
+- Preservation of successfully translated records
+
+Do not translate all 2,063 schemes every time a user changes
+the language.
+
+Prioritize visible scheme cards and the scheme currently
+being viewed.
+
+Do not initiate unlimited background translation requests.
+
+Do not automatically run an expensive catalogue-wide AI
+translation operation.
+
+CACHE MANAGEMENT
+
+Where compatible with the existing architecture, use cache
+keys incorporating:
+
+- Scheme ID
+- Target language
+- Relevant source content version
+- Translation schema version
+
+Ensure that a source content change invalidates an outdated
+translation.
+
+Preserve valid existing translations.
+
+Avoid mixing Hindi and Bengali cached content.
+
+Do not cache private profile information inside public
+translation caches.
+
+TRANSLATION ACCURACY
+
+Validate that the translated output preserves:
+
+- Scheme identity
+- Benefit amounts
+- Income limits
+- Dates
+- Age restrictions
+- Percentage requirements
+- Percentile requirements
+- Mandatory conditions
+- Negative wording
+- Exclusion clauses
+- Application deadlines
+- Official URLs
+- Document names
+- Government department names
+
+Do not allow translations to change the meaning of an
+eligibility condition.
+
+If an important number or restriction is lost, reject or
+flag the translation for verification rather than silently
+displaying it as accurate.
+
+Do not classify an automatically generated translation as
+an official government translation.
+
+==========================================================
+SECTION 7 — BUG-12: INCOMPLETE HINDI AND BENGALI SUPPORT
+==========================================================
+
+OBSERVED PROBLEM
+
+After selecting Bengali, the homepage changed language but
+the Smart Document Checklist and various application
+components remained in English.
+
+Perform a complete multilingual audit.
+
+The website is designed to help citizens who may not be
+comfortable reading English.
+
+Full language accessibility is a core product requirement.
+
+SUPPORTED LANGUAGES
+
+- English
+- Hindi
+- Bengali
+
+AUDIT ALL CITIZEN-FACING COMPONENTS
+
+Inspect:
+
+- Homepage
+- Navigation
+- Mobile navigation
+- Search field
+- Quick Scheme Search
+- Category exploration
+- State and ministry filters
+- Search results
+- Scheme cards
+- Scheme details
+- Eligibility checker
+- Profile form
+- AI Assistant
+- Smart Document Checklist
+- Document information modal
+- Document status buttons
+- Checklist introduction
+- Checklist progress
+- Checklist completion summary
+- Smart Scheme Comparator
+- Comparison table
+- Comparison recommendations
+- Compatibility checker
+- Official rule excerpts
+- Comparison chatbot
+- Document Vault
+- Rejection Helper
+- Appeal draft interface
+- Saved schemes
+- Reminders
+- Error messages
+- Empty states
+- Loading messages
+- Confirmation dialogs
+- Toast messages
+- Footer
+- Accessibility labels
+- PDF exports
+- Print views
+- Speech and read-aloud controls
+
+Search for hardcoded English strings inside React components.
+
+Move appropriate fixed interface text into the existing
+localization resources.
+
+Do not translate internal identifiers, scheme slugs,
+database keys, API endpoints or programming identifiers.
+
+Use consistent existing translation utilities and language
+context.
+
+Ensure that changing the language immediately updates
+all fixed interface elements without requiring a page reload.
+
+PRESERVE APPLICATION STATE
+
+Changing language must preserve:
+
+- Current page
+- Selected scheme
+- Selected comparison schemes
+- Checklist progress
+- User profile inputs
+- Search filters
+- Search results
+- Saved schemes
+- Active conversation
+- Current application state
+
+Do not reset the entire interface when switching languages.
+
+SMART DOCUMENT CHECKLIST
+
+Pay particular attention to:
+
+- Document titles
+- Mandatory requirements
+- Conditional requirements
+- Pending
+- Available
+- Not applicable
+- Needs verification
+- Why required
+- Where to obtain
+- Issuing authority
+- Document validity
+- Application readiness
+- Official application links
+- Progress labels
+
+Use natural, understandable Bengali and Hindi.
+
+For example:
+
+English:
+Admission receipt
+
+Bengali:
+ভর্তির রসিদ
+
+Hindi:
+प्रवेश रसीद
+
+English:
+Official verification required
+
+Bengali:
+সরকারি সূত্রে যাচাই করা প্রয়োজন
+
+Hindi:
+आधिकारिक स्रोत से सत्यापन आवश्यक है
+
+Ensure consistent terminology across the application.
+
+DYNAMIC SCHEME INFORMATION
+
+Translate available programme information, including:
+
+- Scheme description
+- Objectives
+- Benefits
+- Eligibility
+- Exclusions
+- Documents
+- Application process
+- Important instructions
+- Frequently asked questions
+
+Preserve official scheme names and abbreviations where
+needed for recognition.
+
+Allow the original official wording to remain accessible.
+
+Do not invent an official translated scheme name.
+
+TEXT-TO-SPEECH AND READ-ALOUD
+
+Inspect the existing audio implementation.
+
+When Bengali is selected:
+
+- Use the available Bengali text.
+- Prefer an appropriate Bengali voice.
+- Do not automatically read the English version.
+
+When Hindi is selected:
+
+- Use the available Hindi text.
+- Prefer an appropriate Hindi voice.
+
+When English is selected:
+
+- Use an appropriate English voice.
+
+Use suitable language identifiers where supported:
+
+en-IN
+hi-IN
+bn-IN
+
+Check actual browser and device voice availability.
+
+Do not assume that every device has every voice installed.
+
+If a suitable voice is unavailable, display an honest
+localized message or use an existing supported fallback.
+
+Stop previous speech when:
+
+- The language changes.
+- The user presses Stop.
+- The scheme changes.
+- The user navigates away.
+- Another speech session begins.
+
+Do not cause overlapping speech.
+
+PDF AND PRINT SUPPORT
+
+Check that Bengali and Hindi text renders correctly in
+generated PDFs.
+
+Inspect font support, glyph coverage and complex-script
+shaping.
+
+Do not accept broken characters, empty boxes or unreadable
+text as successful multilingual PDF generation.
+
+If the current PDF library cannot correctly render complex
+scripts, investigate a compatible rendering strategy without
+breaking existing English PDF exports.
+
+MULTILINGUAL ACCEPTANCE TEST
+
+Perform this journey in all three languages:
+
+Homepage
+→ Search for a scheme
+→ Open scheme details
+→ Check eligibility
+→ Compare two schemes
+→ Open compatibility rules
+→ Generate checklist
+→ Mark a document available
+→ Read the explanation
+→ Change language
+→ Export PDF or print
+→ Return to the previous screen
+
+Verify the actual displayed text and preserved application
+state.
+
+Do not consider the presence of a language selector proof
+of complete translation support.
+
+==========================================================
+SECTION 8 — BUG-13: INCORRECT BENEFIT AMOUNT EXTRACTION
+==========================================================
+
+OBSERVED PROBLEM
+
+The previous catalogue audit identified 86 malformed benefit
+amount labels, including values such as:
+
+"rs,"
+
+Investigate the current benefit amount extraction logic.
+
+Inspect the existing extractBenefitAmount function and
+related formatting and normalization functions.
+
+The existing implementation may match characters inside
+ordinary English words or accept punctuation without a
+valid number.
+
+REQUIRED FIX
+
+Develop a reliable, context-aware benefit extraction system.
+
+Correctly interpret supported monetary formats, including:
+
+₹1000
+₹ 1,000
+₹12,000 per annum
+₹ 12,000/-
+Rs. 5,000
+Rs 5000
+INR 2,50,000
+₹2.5 lakh
+₹5 lakhs
+₹1 crore
+Rs. 50 thousand
+₹500 per month
+₹15,000 per semester
+₹1,000 to ₹5,000
+Up to ₹50,000
+75% subsidy
+Interest subsidy of 3%
+
+Do not accept:
+
+"rs,"
+"rs."
+"₹"
+"Rs"
+"INR"
+"₹,"
+Empty monetary values
+Punctuation-only values
+Malformed numeric values
+
+Differentiate between:
+
+- Scholarship payment
+- Monthly pension
+- Annual benefit
+- One-time grant
+- Loan amount
+- Maximum available loan
+- Subsidy percentage
+- Interest subsidy
+- Insurance coverage
+- Fee reimbursement
+- Stipend
+- Non-financial assistance
+- Income eligibility threshold
+- Application fee
+- Security deposit
+- Institutional budget
+- Total programme allocation
+- Penalty
+- Applicant contribution
+
+A scheme's income ceiling must never be displayed as the
+financial benefit.
+
+A loan must not be presented as a free government grant.
+
+An application fee must not be presented as money received
+by the applicant.
+
+A maximum benefit must not be presented as the guaranteed
+amount every citizen will receive.
+
+MULTIPLE BENEFIT AMOUNTS
+
+Some scholarships offer different amounts depending on
+course, academic level or beneficiary category.
+
+Do not blindly select the first amount in the benefits text.
+
+For example, if an official record contains different
+amounts for arts, science, engineering and medical students,
+preserve the distinctions.
+
+When the profile is incomplete, use wording such as:
+
+"Amount varies by course"
+
+or an evidence-supported range.
+
+Do not present an unsupported personalized amount.
+
+STRUCTURED REPRESENTATION
+
+Where compatible with the application, support:
+
+- Benefit type
+- Currency
+- Minimum amount
+- Maximum amount
+- Exact amount
+- Payment frequency
+- Beneficiary category
+- Applicable course
+- Conditional requirements
+- Original source wording
+- Verification status
+
+Preserve the existing benefit_amount field where required
+for backward compatibility.
+
+Use appropriate Indian number formatting.
+
+Ensure that monetary values are consistently displayed
+across:
+
+- Homepage recommendations
+- Search results
+- Scheme cards
+- Scheme details
+- Eligibility results
+- Comparison tables
+- Assistant responses
+- PDF exports
+
+If a benefit cannot be reliably extracted, display a
+meaningful description such as:
+
+"Benefit amount varies"
+
+or:
+
+"View official benefit details"
+
+Do not manufacture a numeric value.
+
+ENCODING CORRECTION
+
+Inspect and repair common corrupted text representations
+where reliable normalization is possible.
+
+Examples include malformed rupee symbols, quotation marks,
+apostrophes and byte-order markers.
+
+Preserve the raw source information.
+
+Run a complete catalogue audit after implementing the fix.
+
+Report the actual number of malformed benefit labels
+remaining and provide examples requiring manual review.
+
+==========================================================
+SECTION 9 — BUG-14: DISTRICT SELECTION IS IGNORED
+==========================================================
+
+OBSERVED PROBLEM
+
+Users can select a district in the Quick Scheme Search
+wizard.
+
+However, the previously inspected implementation maintained
+district state in the frontend without including it in the
+submitted recommendation profile.
+
+The backend did not incorporate the selected district into
+Quick Search matching.
+
+REQUIRED FIX
+
+Trace district data through:
+
+- State selection
+- District dropdown
+- React state
+- Quick Search request body
+- Backend request validation
+- Citizen profile type
+- Profile normalization
+- Eligibility engine
+- Scheme search
+- Recommendation ranking
+- Saved profile
+- Personalized comparisons where applicable
+
+Ensure that the selected district reaches the backend and
+is preserved correctly.
+
+Do not introduce district-based eligibility decisions when
+the source record contains no district restrictions.
+
+LOCATION HANDLING
+
+Support:
+
+- State-wide schemes
+- District-specific schemes
+- Multi-district schemes
+- Central schemes
+- Rural and urban restrictions
+- Region-specific programme coverage
+- District names with alternative spellings
+- Normalized identifiers
+- Unknown district
+- Recently created or renamed districts where supported
+
+Keep canonical location values independent of the
+interface language.
+
+Selecting Bengali or Hindi must not break district matching.
+
+If a user selects West Bengal and Nadia, the matching engine
+should understand the selected state and district consistently.
+
+If the user changes the state, clear or replace any district
+that does not belong to the newly selected state.
+
+Do not assume that every mention of a district inside a
+scheme description establishes an eligibility restriction.
+
+Separate:
+
+- The district where a programme is available
+- The location of a government office
+- The location of an educational institution
+- Applicant residence
+- Applicant domicile
+
+Only enforce a district restriction when supported by
+reliable evidence.
+
+If the restriction is unavailable, classify district
+applicability as unknown or unrestricted according to
+the evidence.
+
+Do not exclude otherwise relevant national or state-wide
+schemes simply because the district was supplied.
+
+TEST CASES
+
+Test:
+
+- West Bengal, Nadia
+- West Bengal, North 24 Parganas
+- West Bengal, Jalpaiguri
+- West Bengal, Kolkata
+- State selected without district
+- State changed after selecting district
+- Invalid state and district combination
+- District-specific scheme
+- Multi-district scheme
+- State-wide scheme
+- Nationwide scheme
+
+Use synthetic fixtures for district-specific tests if the
+catalogue lacks reliable examples.
+
+Clearly distinguish synthetic tests from real scheme data.
+
+Confirm through request inspection that district information
+is genuinely sent to and evaluated by the backend.
+
+Do not merely change the frontend display.
+
+==========================================================
+SECTION 10 — BUG-15: INCORRECT APPLICATION LINKS
+==========================================================
+
+OBSERVED PROBLEM
+
+All 2,063 base catalogue records in the previously inspected
+version contained identical source_url and apply_url values.
+
+Many of these addresses are myScheme information listings.
+
+An information listing may help the citizen find the
+application process, but it is not necessarily the direct
+application destination.
+
+The current interface may therefore give users misleading
+expectations.
+
+REQUIRED FIX
+
+Understand the distinction between:
+
+1. Government scheme information page.
+2. Official scheme department website.
+3. Direct online application portal.
+4. Registration page.
+5. Login portal.
+6. Application status portal.
+7. Offline application instructions.
+8. Official guideline document.
+9. Grievance portal.
+10. Renewal portal.
+
+Implement a structured and evidence-based linking system.
+
+Possible fields:
+
+- source_url
+- official_scheme_url
+- application_url
+- registration_url
+- application_status_url
+- renewal_url
+- grievance_url
+- guidelines_url
+- application_mode
+- link_verification_status
+- last_link_checked
+- application_cycle
+- source_evidence
+
+Adapt these concepts to the existing architecture.
+
+Do not break existing API consumers.
+
+OFFICIAL SOURCE RESEARCH
+
+Where research is available, begin by verifying the
+high-priority schemes used in the demonstration.
+
+Examples:
+
+- Swami Vivekananda Merit-cum-Means Scholarship
+- Central Sector Scheme of Scholarship for College and
+  University Students
+- PM-KISAN
+- Relevant educational assistance schemes
+- Relevant West Bengal government schemes
+
+Look for the official application destination inside:
+
+- Current government programme guidelines
+- Official scheme information listings
+- Administering department websites
+- Current application notifications
+- Official scholarship portals
+
+Do not construct an application URL using guessed patterns.
+
+Do not assume that every government homepage is a direct
+application link.
+
+Do not fabricate application destinations for records
+without verified information.
+
+Do not automatically label a portal as currently accepting
+applications without reliable evidence.
+
+FRONTEND BUTTON BEHAVIOUR
+
+Case 1 — Confirmed direct application destination
+
+Display:
+"Apply on Official Portal"
+
+Case 2 — Only a myScheme information listing is available
+
+Display:
+"View on myScheme"
+
+Case 3 — Official programme page is available
+
+Display:
+"Visit Official Scheme Website"
+
+Case 4 — Application is offline
+
+Display:
+"View Offline Application Instructions"
+
+Show confirmed office and process information where available.
+
+Case 5 — Application destination is unavailable
+
+Display:
+"Application link not confirmed"
+
+Provide an available source or verification route.
+
+Case 6 — Application cycle is confirmed closed
+
+Display:
+"Applications currently closed"
+
+Only use this status when supported by dated official
+information.
+
+Do not use an outdated deadline to assume the scheme has
+permanently ended.
+
+LINK VALIDATION
+
+Validate URLs using existing shared URL handling functions
+where appropriate.
+
+Preserve exact verified official addresses.
+
+Handle:
+
+- Missing URLs
+- Malformed URLs
+- Empty URLs
+- Redirected pages
+- Changed government portals
+- Information listings
+- Login pages
+- Inaccessible destinations
+- Temporary server errors
+- Application-cycle-specific links
+
+A successful HTTP response alone does not establish that
+a page is the correct application form.
+
+Do not send sensitive citizen profile information inside
+external link parameters.
+
+Do not route citizens to arbitrary AI-generated websites.
+
+Maintain consistent link labels across:
+
+- Search results
+- Scheme cards
+- Scheme detail modal
+- Comparison
+- Checklist
+- Assistant
+- Rejection Helper
+- PDF exports
+- Saved schemes
+
+Where a link cannot be independently confirmed, preserve its
+information-source role and report its verification status.
+
+Create a link quality report showing:
+
+- Verified application destinations
+- Information-only destinations
+- Offline application schemes
+- Missing destinations
+- Unconfirmed destinations
+- Links requiring manual review
+
+Do not claim all links have been independently checked
+unless the entire relevant validation was actually performed.
+
+==========================================================
+SECTION 11 — BUG-16: AMBIGUOUS SCHEME COMPATIBILITY RESULT
+==========================================================
+
+PRIORITY: VERY HIGH
+
+This is one of SchemeSaathi's most important distinguishing
+features.
+
+Improve the existing Smart Scheme Comparator without
+removing its current functionality.
+
+OBSERVED PROBLEM
+
+The current compatibility feature asks:
+
+"Check If I Can Apply for Both"
+
+However, the resulting analysis can focus on simultaneous
+receipt of benefits.
+
+Submitting applications and receiving financial benefits
+are separate questions.
+
+A restriction on receiving two benefits does not
+automatically prove that submitting two applications is
+prohibited.
+
+The application must distinguish these questions clearly.
+
+----------------------------------------------------------
+11.1 SEPARATE COMPATIBILITY DECISIONS
+----------------------------------------------------------
+
+Provide two independent decisions.
+
+QUESTION 1
+
+"Can I apply for both schemes?"
+
+Evaluate whether the applicant may submit applications for
+both schemes during the relevant application cycle.
+
+QUESTION 2
+
+"Can I receive benefits from both schemes?"
+
+Evaluate whether both benefits can be received together
+under the relevant conditions.
+
+Consider a third supporting question where appropriate:
+
+"If selected for both, what should I verify before accepting
+either benefit?"
+
+Never collapse these decisions into one vague result.
+
+----------------------------------------------------------
+11.2 STRUCTURED COMPATIBILITY OUTCOMES
+----------------------------------------------------------
+
+Each question should independently support outcomes such as:
+
+- Appears permitted
+- Restricted
+- Conditional
+- Insufficient information
+- Conflicting official information
+- Individual eligibility requires confirmation
+
+Every outcome must include:
+
+- Plain-language explanation
+- Relevant scheme name
+- Specific condition
+- Supporting source excerpt
+- Source URL
+- Verification status
+- Applicable academic or financial year when known
+- Remaining uncertainty
+- Recommended next action
+
+Do not automatically present all outcomes as green.
+
+Use the existing visual identity.
+
+Suggested status presentation:
+
+Green:
+Explicit permission supported by adequate evidence.
+
+Red:
+Explicit restriction supported by adequate evidence.
+
+Amber:
+Conditional permission or restriction requiring review.
+
+Neutral:
+Information unavailable or insufficient.
+
+Do not rely on colour alone.
+Provide clear text labels and accessible icons.
+
+----------------------------------------------------------
+11.3 DEEP RULE ANALYSIS
+----------------------------------------------------------
+
+Inspect current compatibility logic, including:
+
+- Restriction pattern matching
+- Hard restriction pattern matching
+- Permission pattern matching
+- Declaration requirements
+- Exclusion excerpts
+- Eligibility excerpts
+- Benefit descriptions
+- Application instructions
+- Same-purpose analysis
+- Department overlap
+- Supporting evidence
+- Individual eligibility checking
+
+Recognize the difference between:
+
+- Cannot apply
+- Cannot submit another application
+- Cannot receive another scholarship
+- Cannot receive simultaneous benefits
+- Cannot receive funding for the same purpose
+- Cannot receive funding for the same course
+- Cannot receive funding during the same academic period
+- Cannot receive another government scholarship
+- Cannot receive another state scholarship
+- Cannot receive duplicate reimbursement
+- Must disclose other financial assistance
+- Must withdraw from another scholarship
+- May receive an additional one-time grant
+- May receive an exception under specified conditions
+
+Analyze the scope of every restriction.
+
+Do not assume that different government departments
+automatically permit simultaneous benefits.
+
+Do not assume that similar purposes automatically prohibit
+simultaneous benefits.
+
+Do not infer permission from silence.
+
+Do not treat the absence of an exclusions field as proof
+that no restriction exists.
+
+Do not rely on a single matched keyword without considering
+the surrounding sentence.
+
+Do not confuse a declaration requirement with an absolute
+prohibition.
+
+Identify negation, exceptions and conditional wording.
+
+Where the existing regular expression logic is insufficient,
+use structured reviewed rules and evidence-aware extraction.
+
+AI may assist in explaining the conditions.
+
+Final compatibility outcomes should remain traceable to
+actual rule evidence.
+
+----------------------------------------------------------
+11.4 REQUIRED SCHOLARSHIP TEST CASE
+----------------------------------------------------------
+
+Test these existing scheme IDs:
+
+Scheme A:
+svmcms
+
+Swami Vivekananda Merit-cum-Means Scholarship
+
+Scheme B:
+csss-cus
+
+Central Sector Scheme of Scholarship for College and
+University Students
+
+Existing comparison link:
+
+https://schemesaathi2026.ai.studio/?view=comparator&compare=svmcms%2Ccsss-cus
+
+Research these sources where available:
+
+https://www.myscheme.gov.in/schemes/svmcms
+
+https://www.myscheme.gov.in/schemes/csss-cus
+
+https://svmcm.wb.gov.in/
+
+https://www.education.gov.in/
+
+https://scholarships.gov.in/
+
+Check the latest applicable official guidelines.
+
+Do not rely exclusively on the previously stored catalogue
+if newer official guidance is available.
+
+For this test case:
+
+- Identify the exact scope of any simultaneous scholarship
+  restrictions.
+- Determine whether the evidence concerns application,
+  selection, acceptance or receipt of benefits.
+- Identify relevant academic-year conditions.
+- Identify any withdrawal requirements.
+- Identify exceptions or special cases.
+- Identify uncertain or missing information.
+- Display supporting source evidence.
+
+Do not hardcode the outcome specifically for these two
+scheme IDs.
+
+The logic must generalize to other scheme combinations.
+
+If application permission cannot be established but
+simultaneous benefit receipt is restricted, communicate the
+two outcomes separately.
+
+For example, where supported by the evidence:
+
+APPLICATION SUBMISSION
+
+"Official confirmation required. The available records do
+not establish whether both applications may be submitted."
+
+RECEIVING BOTH BENEFITS
+
+"Restriction identified. Review the highlighted scholarship
+condition before accepting either award."
+
+These are examples of presentation, not predetermined
+government decisions.
+
+Use the actual evidence.
+
+----------------------------------------------------------
+11.5 COMPARATOR USER EXPERIENCE
+----------------------------------------------------------
+
+Keep the existing comparison features.
+
+Improve the compatibility result so a first-time citizen
+can understand it quickly.
+
+Present:
+
+1. Short answer to application submission.
+2. Short answer to simultaneous benefit receipt.
+3. Why the system reached each conclusion.
+4. Relevant source wording.
+5. Unresolved conditions.
+6. Suggested next action.
+7. Link to applicable official sources.
+8. Existing checklist and comparison actions.
+
+Keep detailed technical information expandable.
+
+Avoid long walls of text before the main answer.
+
+Use natural English, Hindi and Bengali.
+
+Preserve:
+
+- Comparison sharing
+- Preloaded comparison URLs
+- Existing comparison tables
+- Document comparison
+- Checklist integration
+- PDF export
+- Print
+- Read-aloud
+- AI follow-up questions
+- Existing profile personalization
+
+Ensure the AI Assistant, compatibility panel, comparison
+PDF and spoken explanation do not contradict each other.
+
+----------------------------------------------------------
+11.6 COMPATIBILITY ACCEPTANCE TESTS
+----------------------------------------------------------
+
+Test the following synthetic and real-record scenarios:
+
+1. Both schemes explicitly permit simultaneous benefits.
+
+2. One scheme explicitly prohibits simultaneous benefits.
+
+3. One scheme prohibits multiple applications.
+
+4. One scheme prohibits receiving another scholarship but
+   says nothing about applying.
+
+5. Both schemes lack relevant exclusions.
+
+6. Both schemes serve similar purposes but contain no
+   explicit compatibility rule.
+
+7. Schemes are administered by different departments.
+
+8. One scheme contains a conditional exception.
+
+9. One scheme requires a declaration.
+
+10. Official sources conflict.
+
+11. One scheme contains an outdated rule.
+
+12. The applicant's individual eligibility remains unknown.
+
+13. Three schemes are compared together.
+
+14. One source contains an exception for one-time grants.
+
+15. One restriction applies only to the same academic year.
+
+For every case, verify that the system preserves uncertainty
+and does not turn missing evidence into permission.
+
+==========================================================
+SECTION 12 — PERFORMANCE AND RESOURCE OPTIMIZATION
+==========================================================
+
+After repairing BUG-09 through BUG-16, review performance
+across the affected application flows.
+
+Investigate:
+
+- Duplicate API requests
+- Repeated catalogue parsing
+- Unnecessary database reads
+- Excessive React re-rendering
+- Unnecessary translation calls
+- Duplicate Gemini requests
+- Repeated expensive calculations
+- Large response payloads
+- Blocking frontend operations
+- Inconsistent caching
+- Stale cached information
+- Obsolete requests
+- Slow component initialization
+
+Apply targeted improvements where measurements support them.
+
+Do not introduce unnecessary architectural complexity.
+
+Use appropriate:
+
+- Request deduplication
+- Debouncing for search input
+- Bounded caching
+- Memoization of expensive calculations
+- Pagination
+- Lazy loading of nonessential components
+- Request cancellation
+- Source-version-aware cache invalidation
+- Reusable normalized catalogue indexes
+
+Do not cache private user profile information in shared
+public caches.
+
+Do not reuse one user's AI answer for another user's
+personalized query.
+
+Do not serve outdated eligibility rules after scheme data
+has changed.
+
+Track actual performance before and after optimization.
+
+==========================================================
+SECTION 13 — AUTOMATED TESTING AND REGRESSION PROTECTION
+==========================================================
+
+Create reproducible automated tests for all eight P1 bugs.
+
+Use the existing testing framework where available.
+
+If no test framework exists, use a lightweight compatible
+approach.
+
+TEST GROUP 1 — AI PERFORMANCE
+
+- Successful local response
+- Successful AI response
+- Slow provider
+- Provider timeout
+- Quota limitation
+- HTTP 429
+- HTTP 502
+- HTTP 503
+- Empty response
+- Invalid structured response
+- Duplicate submission
+- User cancellation
+- Multiple conversation turns
+- Relevant source retrieval
+- Fallback correctness
+
+TEST GROUP 2 — REJECTION HELPER
+
+- Simple pasted rejection text
+- Missing scheme identity
+- Explicit scheme identity
+- Complex rejection
+- Invalid document
+- Slow OCR
+- AI unavailable
+- Generic notice
+- Multilingual notice
+- Draft with missing personal details
+
+TEST GROUP 3 — TRANSLATION
+
+- English to Bengali
+- English to Hindi
+- Bengali to English
+- Hindi to English
+- Hindi to Bengali
+- Bengali to Hindi
+- Cached translations
+- Missing translations
+- Translation provider failure
+- Partial batch failure
+- Unsupported model response
+- Large input
+- Rapid language switching
+- State preservation
+- Translation key consistency
+- Numeric and exclusion preservation
+
+TEST GROUP 4 — BENEFIT EXTRACTION
+
+- Valid rupee amounts
+- Indian comma formatting
+- Lakhs and crores
+- Monthly and annual benefits
+- Conditional amounts
+- Multiple benefit tiers
+- Loan amounts
+- Subsidy amounts
+- Application fees
+- Income thresholds
+- Invalid currency strings
+- Empty benefit text
+- Malformed encoding
+- Non-financial benefits
+
+TEST GROUP 5 — DISTRICT FILTERING
+
+- Correct state and district
+- Invalid district
+- Missing district
+- State-wide scheme
+- District-only scheme
+- Multiple districts
+- Central scheme
+- Language switching
+- State change
+
+TEST GROUP 6 — APPLICATION LINKS
+
+- Verified application destination
+- Information-only listing
+- Offline scheme
+- Missing URL
+- Invalid URL
+- Expired application cycle
+- Registration link
+- Renewal link
+- General government homepage
+- Unverified destination
+
+TEST GROUP 7 — SCHEME COMPATIBILITY
+
+- Application submission allowed
+- Benefit receipt prohibited
+- Application submission unknown
+- Conditional compatibility
+- Explicit permission
+- Explicit exclusion
+- Missing evidence
+- Conflicting evidence
+- Three-scheme comparison
+- Relevant official excerpts
+- Correct multilingual presentation
+
+TEST GROUP 8 — PREVIOUS P0 REGRESSION TESTS
+
+Confirm that previous repairs remain functional:
+
+- Blank profiles cannot produce confirmed eligibility.
+- Optional-only conditions cannot establish eligibility.
+- Institutional grants are not individual scholarships.
+- Institution age is not applicant age.
+- Incomplete eligibility rules produce uncertainty.
+- Missing document requirements are preserved.
+- Incomplete checklists cannot falsely show unconditional
+  completion.
+- Verification dates are genuine.
+- Rejection notices do not generate unrelated scheme links.
+
+TEST GROUP 9 — EXISTING APPLICATION FEATURES
+
+Confirm continued operation of:
+
+- Homepage
+- Navigation
+- Scheme directory
+- Category filters
+- Search
+- Pagination
+- Profile
+- Login interface
+- Existing authentication flows
+- Eligibility
+- AI Assistant
+- Smart Checklist
+- Smart Comparator
+- Document Vault
+- Rejection Helper
+- Saved schemes
+- Reminders
+- Benefit Gap Intelligence
+- Administrative interface
+- Theme switching
+- Language switching
+- Mobile navigation
+- PDF export
+- Print
+- Shareable comparison links
+
+Use synthetic profiles and test fixtures.
+
+Do not use real citizen documents or production user data
+for testing.
+
+==========================================================
+SECTION 14 — BUILD AND BROWSER VALIDATION
+==========================================================
+
+Inspect package.json and execute supported project scripts.
+
+Where available, run:
+
+npm run lint
+npm run build
+npm test
+
+Also execute any newly created regression test scripts.
+
+Check:
+
+- TypeScript compilation
+- Missing imports
+- Incorrect exports
+- Broken API response types
+- Undefined values
+- Incorrect state transitions
+- Runtime errors
+- Browser console exceptions
+- Network failures
+- Missing translation keys
+- Duplicate API requests
+- Infinite loading states
+- Incorrect source links
+- Incorrect currency formatting
+- Incorrect compatibility conclusions
+
+Where browser testing is available, test:
+
+- 360px mobile
+- 390px mobile
+- 768px tablet
+- 1024px laptop
+- 1440px desktop
+
+Inspect English, Hindi and Bengali layouts.
+
+Ensure translated text does not overlap, disappear, overflow
+or become unreadable.
+
+Do not claim that mobile, audio, translation or browser
+testing passed when these checks could not be performed.
+
+==========================================================
+SECTION 15 — IMPLEMENTATION SEQUENCE
+==========================================================
+
+Complete the task in these controlled phases:
+
+PHASE A
+Inspect architecture, existing P0 fixes and project state.
+
+PHASE B
+Establish performance and behaviour baselines.
+
+PHASE C
+Repair AI Assistant performance and Rejection Helper latency.
+
+PHASE D
+Repair translation architecture and HTTP 502 handling.
+
+PHASE E
+Complete static interface localization and dynamic language
+support.
+
+PHASE F
+Repair benefit extraction and currency interpretation.
+
+PHASE G
+Implement correct district data flow and filtering.
+
+PHASE H
+Repair application destination classification.
+
+PHASE I
+Implement separate application and benefit compatibility
+decisions.
+
+PHASE J
+Execute regression tests, catalogue validation and build
+checks.
+
+PHASE K
+Inspect final changes and produce a complete engineering
+report.
+
+Complete one phase at a time.
+
+After each phase:
+
+- Review modified files.
+- Run applicable targeted tests.
+- Inspect related functionality.
+- Repair regressions.
+- Record remaining limitations.
+- Continue to the next phase.
+
+Do not stop after producing a plan.
+
+If context or execution limits prevent completion, maintain
+a progress file containing:
+
+- Completed phases
+- Modified files
+- Tests executed
+- Tests passed
+- Tests failed
+- Outstanding issues
+- Exact next implementation step
+
+Do not repeat completed modifications unnecessarily when
+continuing.
+
+==========================================================
+SECTION 16 — FINAL ENGINEERING COMPLETION REPORT
+==========================================================
+
+After implementation, provide a comprehensive report.
+
+A. BUG STATUS TABLE
+
+For BUG-09 through BUG-16, include:
+
+- Bug ID
+- Original problem
+- Root cause
+- Modified files
+- Implemented solution
+- Tests performed
+- Actual test result
+- Remaining limitations
+
+Use these statuses:
+
+- Fixed and tested
+- Fixed but requires runtime verification
+- Partially fixed
+- Requires official source research
+- Not reproduced
+- Unresolved
+
+B. PERFORMANCE COMPARISON
+
+Provide measured before-and-after results for:
+
+- AI Assistant response time
+- Time to first useful content
+- Rejection Helper response time
+- Translation batch execution
+- Number of Gemini calls
+- Retry count
+- Token usage where available
+- Fallback activation time
+- Search response time
+
+State the test sample size and environment.
+
+C. DATA QUALITY COMPARISON
+
+Include:
+
+- Original scheme count
+- Final scheme count
+- Unique scheme IDs
+- Malformed benefit amounts before and after
+- Records with uncertain benefit information
+- Confirmed application destinations
+- Information-only links
+- Records requiring link review
+- District-specific rule coverage
+- Unresolved compatibility information
+
+D. MULTILINGUAL REPORT
+
+For each major page, indicate:
+
+- English status
+- Hindi status
+- Bengali status
+- Static translation completeness
+- Dynamic translation availability
+- Audio verification status
+- PDF rendering verification status
+- Remaining untranslated content
+
+E. TEST REPORT
+
+Include:
+
+- Total tests executed
+- Passed tests
+- Failed tests
+- Skipped tests
+- TypeScript validation result
+- Production build result
+- Browser validation result
+- Existing P0 regression test results
+
+F. MODIFIED FILES
+
+List every file created, changed or removed.
+
+Explain why the modification was necessary.
+
+G. RESEARCH REPORT
+
+Provide the authoritative documentation and government
+sources actually consulted.
+
+For programme-specific findings, include relevant dates,
+source links and the applicable scope of each rule.
+
+H. REMAINING LIMITATIONS
+
+Clearly explain any unresolved issues involving:
+
+- Missing government information
+- API availability
+- API quota
+- Model limitations
+- Lack of research access
+- Unverified translations
+- Missing verification evidence
+- Deployment differences
+- Untested functionality
+
+==========================================================
+FINAL ACCEPTANCE REQUIREMENTS
+==========================================================
+
+The repaired application should satisfy the following:
+
+1. Ordinary citizen questions no longer wait indefinitely
+   for an AI response.
+
+2. The AI Assistant provides useful local information when
+   the AI provider is unavailable.
+
+3. The Rejection Helper handles straightforward cases
+   efficiently without guessing scheme identity.
+
+4. Translation failures do not break the entire page.
+
+5. Fixed interface elements work in English, Hindi and
+   Bengali without requiring a Gemini API call.
+
+6. Translated content preserves financial amounts,
+   eligibility restrictions and programme meaning.
+
+7. Benefit labels never display malformed strings such
+   as "rs,".
+
+8. District selection reaches the actual matching engine.
+
+9. Information listings are correctly distinguished from
+   direct application portals.
+
+10. Scheme compatibility separates application submission
+    from receiving multiple benefits.
+
+11. Missing evidence does not automatically become permission.
+
+12. Previously repaired critical bugs remain resolved.
+
+13. Existing features and catalogue records remain intact.
+
+14. The application builds successfully where the environment
+    supports the required dependencies.
+
+15. All reported results are based on actual evidence.
+
+Do not optimize for artificial test scores.
+
+Do not hide unresolved errors.
+
+Do not manufacture government information.
+
+Do not create misleading completion reports.
+
+The goal is to make SchemeSaathi faster, more accurate,
+more understandable, more accessible and more trustworthy
+for real Indian citizens.
+
+Begin the complete investigation and implementation now.
